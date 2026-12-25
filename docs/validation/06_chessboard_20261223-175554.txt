@@ -1,0 +1,18 @@
+========== CHESSBOARD VALIDATION ==========
+Accepted pairs: 10
+Evaluated corners: 540
+
+Metric                        Before       After
+Mean (px)                     3.3250      0.8398
+Median (px)                   3.3618      0.7240
+RMS (px)                      3.5324      1.0297
+P95 (px)                      5.1148      1.9184
+Maximum (px)                  5.4750      2.1671
+
+Residual vertical error:
+Within 0.5 px: 35.93%
+Within 1.0 px: 64.07%
+Within 2.0 px: 97.04%
+Within 3.0 px: 100.00%
+Positive disparities: 100.00%
+Median disparity: 121.820 px

@@ -1,0 +1,27 @@
+========== METRIC VALIDATION ==========
+Measurement: 10
+Calibration: stereo_20261223-204406.npz
+Reference: 1.4000 m
+Captured frames: 30
+ROI: (140, 101, 181, 142)
+Confidence threshold: 128
+Minimum common valid pixels: 20
+Common coverage: 91.95%
+
+RAW
+valid_frames: 30.0000
+mean_m: 1.4813
+median_m: 1.4813
+bias_mm: 81.2822
+mae_mm: 81.2822
+rmse_mm: 81.2822
+std_mm: 0.0000
+
+WLS
+valid_frames: 30.0000
+mean_m: 1.4831
+median_m: 1.4831
+bias_mm: 83.0743
+mae_mm: 83.0743
+rmse_mm: 83.0749
+std_mm: 0.3385

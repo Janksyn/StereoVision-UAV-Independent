@@ -1,0 +1,11 @@
+Adjacent obstacle separation: PASS
+Unknown region identification: PASS
+Obstacle 1 | Distance=1.000 m | Area=6000 px | Width=0.148 m | Height=0.249 m
+Obstacle 2 | Distance=2.000 m | Area=6000 px | Width=0.296 m | Height=0.497 m
+Continuous sloped surface: PASS
+
+========== DETECTION BENCHMARK ==========
+Mean: 3.6103 ms
+Median: 3.6077 ms
+P95: 3.6610 ms
+Maximum: 3.8285 ms

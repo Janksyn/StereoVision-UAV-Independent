@@ -1,0 +1,65 @@
+[0:27:29.697445636] [14935]  INFO Camera camera_manager.cpp:340 libcamera v0.8.0+rpt20261104
+[0:27:29.709655140] [14943]  INFO RPI pisp.cpp:725 libpisp version v1.8.0 04-11-2026 (13:34:35)
+[0:27:29.717703772] [14943]  INFO IPAProxy ipa_proxy.cpp:184 Using tuning file /usr/share/libcamera/ipa/rpi/pisp/ov9281_mono.json
+[0:27:29.718827977] [14943]  INFO Camera camera_manager.cpp:223 Adding camera '/base/axi/pcie@1000120000/rp1/i2c@88000/ov9281@60' for pipeline handler rpi/pisp
+[0:27:29.718845236] [14943]  INFO RPI pisp.cpp:1186 Registered camera /base/axi/pcie@1000120000/rp1/i2c@88000/ov9281@60 to CFE device /dev/media3 and ISP device /dev/media0 using PiSP variant BCM2712_C0
+[0:27:29.718880588] [14943]  INFO RPI pisp.cpp:725 libpisp version v1.8.0 04-11-2026 (13:34:35)
+[0:27:29.720369236] [14943]  INFO IPAProxy ipa_proxy.cpp:184 Using tuning file /usr/share/libcamera/ipa/rpi/pisp/ov9281_mono.json
+[0:27:29.721356737] [14943]  INFO Camera camera_manager.cpp:223 Adding camera '/base/axi/pcie@1000120000/rp1/i2c@80000/ov9281@60' for pipeline handler rpi/pisp
+[0:27:29.721370348] [14943]  INFO RPI pisp.cpp:1186 Registered camera /base/axi/pcie@1000120000/rp1/i2c@80000/ov9281@60 to CFE device /dev/media4 and ISP device /dev/media1 using PiSP variant BCM2712_C0
+[0:27:29.725477627] [14935]  INFO Camera camera.cpp:1216 configuring streams: (0) 640x400-YUV420/SMPTE170M (1) 640x400-MONO_PISP_COMP1/RAW
+[0:27:29.725571442] [14943]  INFO RPI pisp.cpp:1502 Sensor: /base/axi/pcie@1000120000/rp1/i2c@80000/ov9281@60 - Selected sensor format: 640x400-Y10_1X10/RAW - Selected CFE format: 640x400-PC1M/RAW/Linear/Rec601/Limited
+[0:27:29.727886128] [14935]  INFO Camera camera.cpp:1216 configuring streams: (0) 640x400-YUV420/SMPTE170M (1) 640x400-MONO_PISP_COMP1/RAW
+[0:27:29.727981850] [14943]  INFO RPI pisp.cpp:1502 Sensor: /base/axi/pcie@1000120000/rp1/i2c@88000/ov9281@60 - Selected sensor format: 640x400-Y10_1X10/RAW - Selected CFE format: 640x400-PC1M/RAW/Linear/Rec601/Limited
+[0:27:29.729969054] [14948]  INFO IPARPI ipa_base.cpp:1512 Sync mode set to client
+[0:27:29.775362995] [14950]  INFO IPARPI ipa_base.cpp:1509 Sync mode set to server
+Waiting for synchronization...
+SyncReady L=False | SyncReady R=False | Offset=-45377.0 us | Discarded=0
+SyncReady L=False | SyncReady R=False | Offset=-45377.0 us | Discarded=2
+SyncReady L=False | SyncReady R=False | Offset=-45377.0 us | Discarded=4
+SyncReady L=False | SyncReady R=False | Offset=-45376.0 us | Discarded=6
+SyncReady L=False | SyncReady R=False | Offset=-45376.0 us | Discarded=8
+SyncReady L=False | SyncReady R=False | Offset=-45376.0 us | Discarded=10
+SyncReady L=False | SyncReady R=False | Offset=-45375.0 us | Discarded=12
+SyncReady L=False | SyncReady R=False | Offset=-45376.0 us | Discarded=14
+SyncReady L=False | SyncReady R=False | Offset=-45376.0 us | Discarded=16
+SyncReady L=False | SyncReady R=False | Offset=-45376.0 us | Discarded=18
+SyncReady L=False | SyncReady R=False | Offset=-45375.0 us | Discarded=20
+SyncReady L=False | SyncReady R=False | Offset=-45377.0 us | Discarded=22
+SyncReady L=False | SyncReady R=False | Offset=-45376.0 us | Discarded=24
+SyncReady L=False | SyncReady R=False | Offset=-45376.0 us | Discarded=26
+SyncReady L=False | SyncReady R=False | Offset=-45375.0 us | Discarded=28
+SyncReady L=False | SyncReady R=False | Offset=-45375.0 us | Discarded=30
+SyncReady L=False | SyncReady R=False | Offset=-45375.0 us | Discarded=32
+SyncReady L=False | SyncReady R=False | Offset=-45375.0 us | Discarded=34
+SyncReady L=False | SyncReady R=False | Offset=-45375.0 us | Discarded=36
+SyncReady L=False | SyncReady R=False | Offset=-45375.0 us | Discarded=38
+SyncReady L=False | SyncReady R=False | Offset=-45375.0 us | Discarded=40
+SyncReady L=False | SyncReady R=False | Offset=-45374.0 us | Discarded=42
+SyncReady L=False | SyncReady R=False | Offset=-45375.0 us | Discarded=44
+SyncReady L=False | SyncReady R=False | Offset=-45375.0 us | Discarded=46
+SyncReady L=False | SyncReady R=False | Offset=-45374.0 us | Discarded=48
+SyncReady L=False | SyncReady R=False | Offset=-45374.0 us | Discarded=50
+SyncReady L=False | SyncReady R=False | Offset=-45376.0 us | Discarded=52
+SyncReady L=False | SyncReady R=False | Offset=-45373.0 us | Discarded=54
+SyncReady L=False | SyncReady R=False | Offset=-66656.0 us | Discarded=56
+SyncReady L=False | SyncReady R=False | Offset=-66653.0 us | Discarded=58
+SyncReady L=False | SyncReady R=False | Offset=-66653.0 us | Discarded=60
+SyncReady L=False | SyncReady R=False | Offset=-66655.0 us | Discarded=62
+SyncReady L=False | SyncReady R=False | Offset=-66654.0 us | Discarded=64
+SyncReady L=False | SyncReady R=False | Offset=-66654.0 us | Discarded=66
+SyncReady L=False | SyncReady R=False | Offset=-66655.0 us | Discarded=68
+SyncReady L=False | SyncReady R=False | Offset=-66654.0 us | Discarded=70
+SyncReady L=False | SyncReady R=False | Offset=-66654.0 us | Discarded=72
+SyncReady L=False | SyncReady R=False | Offset=-66654.0 us | Discarded=74
+SyncReady L=False | SyncReady R=False | Offset=-66654.0 us | Discarded=76
+SyncReady L=False | SyncReady R=False | Offset=-66655.0 us | Discarded=78
+Traceback (most recent call last):
+  File "/home/ardupilot/StereoVision-UAV-Independent/tests/validate_acquisition.py", line 20, in <module>
+    capture.read()
+    ~~~~~~~~~~~~^^
+  File "/home/ardupilot/StereoVision-UAV-Independent/stereo/acquisition.py", line 143, in read
+    raise TimeoutError(
+        "Unable to obtain synchronized stereo pair"
+    )
+TimeoutError: Unable to obtain synchronized stereo pair

@@ -1,0 +1,54 @@
+========== CORNER DEPTH VALIDATION ==========
+Provisional reference: 0.970 m
+Focal length: 443.480956 px
+Rectified baseline: 189.756503 mm
+Translation norm: 189.756503 mm
+Expected disparity: 86.7561 px
+Frame 1: checkerboard not detected
+Frame 2: checkerboard not detected
+Frame 3: checkerboard not detected
+Frame 4: checkerboard not detected
+Frame 5: checkerboard not detected
+Frame 6: checkerboard not detected
+Frame 7: checkerboard not detected
+Frame 8: checkerboard not detected
+Frame 9: checkerboard not detected
+Frame 10: checkerboard not detected
+Frame 11: checkerboard not detected
+Frame 12: checkerboard not detected
+Frame 13: checkerboard not detected
+Frame 14: checkerboard not detected
+Frame 15: checkerboard not detected
+Frame 16: checkerboard not detected
+Frame 17: checkerboard not detected
+Frame 18: checkerboard not detected
+Frame 19: checkerboard not detected
+Frame 20: checkerboard not detected
+Frame 21: checkerboard not detected
+Frame 22: checkerboard not detected
+Frame 23: checkerboard not detected
+Frame 24: checkerboard not detected
+Frame 25: checkerboard not detected
+Frame 26: checkerboard not detected
+Frame 27: checkerboard not detected
+Frame 28: checkerboard not detected
+Frame 29: checkerboard not detected
+Frame 30: checkerboard not detected
+
+========== SUMMARY ==========
+Accepted pairs: 0/30
+
+CORNERS
+Frames: 0/30
+
+RAW
+Frames: 0/30
+
+WLS
+Frames: 0/30
+
+RAW_CONF
+Frames: 0/30
+
+WLS_CONF
+Frames: 0/30

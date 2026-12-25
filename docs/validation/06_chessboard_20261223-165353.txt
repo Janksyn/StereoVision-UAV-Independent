@@ -1,0 +1,82 @@
+Position the chessboard in both cameras.
+[0:34:26.537951852] [19468]  INFO Camera camera_manager.cpp:340 libcamera v0.8.0+rpt20261104
+[0:34:26.549625591] [19479]  INFO RPI pisp.cpp:725 libpisp version v1.8.0 04-11-2026 (13:34:35)
+[0:34:26.558583576] [19479]  INFO IPAProxy ipa_proxy.cpp:184 Using tuning file /usr/share/libcamera/ipa/rpi/pisp/ov9281_mono.json
+[0:34:26.559639648] [19479]  INFO Camera camera_manager.cpp:223 Adding camera '/base/axi/pcie@1000120000/rp1/i2c@88000/ov9281@60' for pipeline handler rpi/pisp
+[0:34:26.559651315] [19479]  INFO RPI pisp.cpp:1186 Registered camera /base/axi/pcie@1000120000/rp1/i2c@88000/ov9281@60 to CFE device /dev/media3 and ISP device /dev/media0 using PiSP variant BCM2712_C0
+[0:34:26.559683537] [19479]  INFO RPI pisp.cpp:725 libpisp version v1.8.0 04-11-2026 (13:34:35)
+[0:34:26.561068887] [19479]  INFO IPAProxy ipa_proxy.cpp:184 Using tuning file /usr/share/libcamera/ipa/rpi/pisp/ov9281_mono.json
+[0:34:26.561994515] [19479]  INFO Camera camera_manager.cpp:223 Adding camera '/base/axi/pcie@1000120000/rp1/i2c@80000/ov9281@60' for pipeline handler rpi/pisp
+[0:34:26.562003070] [19479]  INFO RPI pisp.cpp:1186 Registered camera /base/axi/pcie@1000120000/rp1/i2c@80000/ov9281@60 to CFE device /dev/media4 and ISP device /dev/media1 using PiSP variant BCM2712_C0
+[0:34:26.565822008] [19468]  INFO Camera camera.cpp:1216 configuring streams: (0) 640x400-YUV420/SMPTE170M (1) 640x400-MONO_PISP_COMP1/RAW
+[0:34:26.565892601] [19479]  INFO RPI pisp.cpp:1502 Sensor: /base/axi/pcie@1000120000/rp1/i2c@80000/ov9281@60 - Selected sensor format: 640x400-Y10_1X10/RAW - Selected CFE format: 640x400-PC1M/RAW/Linear/Rec601/Limited
+[0:34:26.567896005] [19468]  INFO Camera camera.cpp:1216 configuring streams: (0) 640x400-YUV420/SMPTE170M (1) 640x400-MONO_PISP_COMP1/RAW
+[0:34:26.567977171] [19479]  INFO RPI pisp.cpp:1502 Sensor: /base/axi/pcie@1000120000/rp1/i2c@88000/ov9281@60 - Selected sensor format: 640x400-Y10_1X10/RAW - Selected CFE format: 640x400-PC1M/RAW/Linear/Rec601/Limited
+[0:34:26.569638002] [19484]  INFO IPARPI ipa_base.cpp:1512 Sync mode set to client
+[0:34:26.614655665] [19486]  INFO IPARPI ipa_base.cpp:1509 Sync mode set to server
+[0:34:33.332010768] [19486]  INFO RPiSync sync.cpp:232 *** Sync achieved! Difference 0us
+[0:34:33.332042509] [19484]  INFO RPiSync sync.cpp:281 *** Sync achieved! Difference -13us
+Attempt 1: chessboard not detected in all images
+Attempt 2: chessboard not detected in all images
+Attempt 3: chessboard not detected in all images
+Attempt 4: chessboard not detected in all images
+Attempt 5: chessboard not detected in all images
+Attempt 6: chessboard not detected in all images
+Attempt 7: chessboard not detected in all images
+Attempt 8: chessboard not detected in all images
+Attempt 9: chessboard not detected in all images
+Attempt 10: chessboard not detected in all images
+Attempt 11: chessboard not detected in all images
+Attempt 12: chessboard not detected in all images
+Attempt 13: chessboard not detected in all images
+Attempt 14: chessboard not detected in all images
+Attempt 15: chessboard not detected in all images
+Attempt 16: chessboard not detected in all images
+Attempt 17: chessboard not detected in all images
+Attempt 18: chessboard not detected in all images
+Attempt 19: chessboard not detected in all images
+Attempt 20: chessboard not detected in all images
+Attempt 21: chessboard not detected in all images
+Attempt 22: chessboard not detected in all images
+Attempt 23: chessboard not detected in all images
+Attempt 24: chessboard not detected in all images
+Attempt 25: chessboard not detected in all images
+Attempt 26: chessboard not detected in all images
+Attempt 27: chessboard not detected in all images
+Attempt 28: chessboard not detected in all images
+Attempt 29: chessboard not detected in all images
+Attempt 30: chessboard not detected in all images
+Attempt 31: chessboard not detected in all images
+Attempt 32: chessboard not detected in all images
+Attempt 33: chessboard not detected in all images
+Attempt 34: chessboard not detected in all images
+Attempt 35: chessboard not detected in all images
+Attempt 36: chessboard not detected in all images
+Attempt 37: chessboard not detected in all images
+Attempt 38: chessboard not detected in all images
+Attempt 39: chessboard not detected in all images
+Attempt 40: chessboard not detected in all images
+Attempt 41: chessboard not detected in all images
+Attempt 42: chessboard not detected in all images
+Attempt 43: chessboard not detected in all images
+Attempt 44: chessboard not detected in all images
+Attempt 45: chessboard not detected in all images
+Attempt 46: chessboard not detected in all images
+Attempt 47: chessboard not detected in all images
+Attempt 48: chessboard not detected in all images
+Attempt 49: chessboard not detected in all images
+Attempt 50: chessboard not detected in all images
+Attempt 51: chessboard not detected in all images
+Attempt 52: chessboard not detected in all images
+Attempt 53: chessboard not detected in all images
+Attempt 54: chessboard not detected in all images
+Attempt 55: chessboard not detected in all images
+Attempt 56: chessboard not detected in all images
+Attempt 57: chessboard not detected in all images
+Attempt 58: chessboard not detected in all images
+Attempt 59: chessboard not detected in all images
+Attempt 60: chessboard not detected in all images
+Traceback (most recent call last):
+  File "/home/ardupilot/StereoVision-UAV-Independent/tests/validate_epipolar_chessboard.py", line 111, in <module>
+    raise RuntimeError("No chessboard pairs detected")
+RuntimeError: No chessboard pairs detected

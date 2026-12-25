@@ -1,0 +1,113 @@
+
+=================================================================
+SCENE 1: 21_obstacles_20261223-213132-040536.npz
+
+V4
+Obstacles: 6
+Assigned pixels: 24028
+ID=4 | Area=7471 px | Distance=1.4757 m | Median=1.4850 m | BBox=(128, 76, 244, 199)
+ID=3 | Area=15330 px | Distance=1.6785 m | Median=1.6857 m | BBox=(207, 0, 319, 199)
+ID=2 | Area=146 px | Distance=1.7713 m | Median=1.7847 m | BBox=(205, 0, 206, 72)
+ID=1 | Area=311 px | Distance=2.0467 m | Median=2.0754 m | BBox=(195, 0, 204, 72)
+ID=5 | Area=129 px | Distance=2.5539 m | Median=2.6570 m | BBox=(141, 26, 165, 39)
+ID=6 | Area=641 px | Distance=2.6871 m | Median=2.7305 m | BBox=(128, 34, 166, 73)
+
+V5
+Obstacles: 6
+Assigned pixels: 24028
+ID=4 | Area=7471 px | Distance=1.4757 m | Median=1.4850 m | BBox=(128, 76, 244, 199)
+ID=3 | Area=15330 px | Distance=1.6785 m | Median=1.6857 m | BBox=(207, 0, 319, 199)
+ID=2 | Area=146 px | Distance=1.7713 m | Median=1.7847 m | BBox=(205, 0, 206, 72)
+ID=1 | Area=311 px | Distance=2.0467 m | Median=2.0754 m | BBox=(195, 0, 204, 72)
+ID=5 | Area=129 px | Distance=2.5539 m | Median=2.6570 m | BBox=(141, 26, 165, 39)
+ID=6 | Area=641 px | Distance=2.6871 m | Median=2.7305 m | BBox=(128, 34, 166, 73)
+
+MERGED COMPONENTS
+
+VALIDATION
+Assigned pixels preserved: True
+Valid mask preserved: True
+Unknown mask preserved: True
+Original components not split: True
+
+BENCHMARK
+V4 | Wall mean=11.111 ms | P95=11.210 ms | CPU mean=14.013 ms
+V5 | Wall mean=11.116 ms | P95=11.201 ms | CPU mean=14.018 ms
+
+=================================================================
+SCENE 2: 21_obstacles_20261223-213137-637892.npz
+
+V4
+Obstacles: 4
+Assigned pixels: 23801
+ID=3 | Area=7336 px | Distance=1.4757 m | Median=1.4850 m | BBox=(128, 76, 243, 199)
+ID=2 | Area=15824 px | Distance=1.6785 m | Median=1.6857 m | BBox=(205, 0, 319, 199)
+ID=1 | Area=351 px | Distance=1.9144 m | Median=1.9395 m | BBox=(192, 0, 204, 63)
+ID=4 | Area=290 px | Distance=2.5539 m | Median=2.5818 m | BBox=(128, 16, 153, 48)
+
+V5
+Obstacles: 4
+Assigned pixels: 23801
+ID=3 | Area=7336 px | Distance=1.4757 m | Median=1.4850 m | BBox=(128, 76, 243, 199)
+ID=2 | Area=15824 px | Distance=1.6785 m | Median=1.6857 m | BBox=(205, 0, 319, 199)
+ID=1 | Area=351 px | Distance=1.9144 m | Median=1.9395 m | BBox=(192, 0, 204, 63)
+ID=4 | Area=290 px | Distance=2.5539 m | Median=2.5818 m | BBox=(128, 16, 153, 48)
+
+MERGED COMPONENTS
+
+VALIDATION
+Assigned pixels preserved: True
+Valid mask preserved: True
+Unknown mask preserved: True
+Original components not split: True
+
+BENCHMARK
+V4 | Wall mean=9.990 ms | P95=11.719 ms | CPU mean=12.898 ms
+V5 | Wall mean=9.952 ms | P95=11.329 ms | CPU mean=12.856 ms
+
+=================================================================
+SCENE 3: 21_obstacles_20261223-213230-842099.npz
+
+V4
+Obstacles: 7
+Assigned pixels: 23722
+ID=7 | Area=748 px | Distance=1.1982 m | Median=1.2255 m | BBox=(131, 176, 177, 199)
+ID=6 | Area=274 px | Distance=1.2092 m | Median=1.2383 m | BBox=(134, 153, 168, 171)
+ID=2 | Area=4494 px | Distance=1.4776 m | Median=1.4813 m | BBox=(172, 77, 243, 199)
+ID=5 | Area=1247 px | Distance=1.4906 m | Median=1.4981 m | BBox=(128, 85, 177, 149)
+ID=1 | Area=16411 px | Distance=1.6714 m | Median=1.6953 m | BBox=(205, 0, 319, 199)
+ID=3 | Area=345 px | Distance=1.9652 m | Median=1.9984 m | BBox=(197, 1, 204, 72)
+ID=4 | Area=203 px | Distance=2.6102 m | Median=2.6276 m | BBox=(128, 54, 147, 74)
+
+V5
+Obstacles: 5
+Assigned pixels: 23722
+ID=1 | Area=1022 px | Distance=1.1982 m | Median=1.2267 m | BBox=(131, 153, 177, 199)
+ID=2 | Area=5741 px | Distance=1.4776 m | Median=1.4850 m | BBox=(128, 77, 243, 199)
+ID=3 | Area=16411 px | Distance=1.6714 m | Median=1.6953 m | BBox=(205, 0, 319, 199)
+ID=4 | Area=345 px | Distance=1.9652 m | Median=1.9984 m | BBox=(197, 1, 204, 72)
+ID=5 | Area=203 px | Distance=2.6102 m | Median=2.6276 m | BBox=(128, 54, 147, 74)
+
+MERGED COMPONENTS
+V4 IDs=[6, 7] -> V5 ID=1 | Area=1022 px
+V4 IDs=[2, 5] -> V5 ID=2 | Area=5741 px
+
+VALIDATION
+Assigned pixels preserved: True
+Valid mask preserved: True
+Unknown mask preserved: True
+Original components not split: True
+
+BENCHMARK
+V4 | Wall mean=11.633 ms | P95=17.276 ms | CPU mean=14.347 ms
+V5 | Wall mean=13.793 ms | P95=19.623 ms | CPU mean=18.000 ms
+
+========== CONSOLIDATED BENCHMARK ==========
+V4 | Samples=450 | Wall mean=10.912 ms | P95=13.138 ms | CPU mean=13.753 ms
+V5 | Samples=450 | Wall mean=11.620 ms | P95=15.117 ms | CPU mean=14.958 ms
+V5 WALL change vs V4: +6.49%
+V5 CPU change vs V4: +8.76%
+
+All preservation checks: PASS
+Comparison saved: /home/ardupilot/StereoVision-UAV-Independent/docs/validation/26_fragment_merging_20261223-214354.png
+Press any key to close.

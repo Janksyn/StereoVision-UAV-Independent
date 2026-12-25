@@ -1,0 +1,197 @@
+
+=== DATASET ===
+Total: 71
+Calibration: 56
+Validation: 15
+Validation IDs: ['001', '006', '011', '016', '021', '026', '031', '036', '041', '046', '051', '056', '061', '066', '071']
+
+Calibrating LEFT camera...
+Left RMS: 0.3276650552390989
+
+Calibrating RIGHT camera...
+Right RMS: 0.289307037652017
+
+Calibrating stereo geometry...
+
+========== CALIBRATION RESULTS ==========
+Left RMS:   0.327665 px
+Right RMS:  0.289307 px
+Stereo RMS: 0.330807 px
+
+K1:
+[[366.63553747   0.         320.9359419 ]
+ [  0.         367.48644235 199.16460522]
+ [  0.           0.           1.        ]]
+
+K2:
+[[367.22878222   0.         296.90920447]
+ [  0.         366.95413784 194.18612649]
+ [  0.           0.           1.        ]]
+
+D1:
+[[ 0.13755442 -0.23417343 -0.00104267  0.00327296  0.079214  ]]
+
+D2:
+[[ 0.13440064 -0.23408501 -0.00117464  0.00483821  0.07435756]]
+
+R:
+[[ 0.99932062  0.0023299  -0.03678146]
+ [-0.00276446  0.99992693 -0.01176808]
+ [ 0.03675135  0.01186177  0.99925404]]
+
+Rotation (degrees):
+(0.6801048106784723, -2.10617170162782, -0.15849913975518135)
+
+Translation (mm):
+[-185.93481171    0.30466353   -5.62729587]
+
+Baseline: 186.0202 mm
+Rectified focal length: 398.1509 px
+
+=== NEW CALIBRATION - TRAINING ===
+Pair 002 | Median=0.0940 px | P95=0.2450 px
+Pair 003 | Median=0.0824 px | P95=0.2415 px
+Pair 004 | Median=0.0946 px | P95=0.2372 px
+Pair 005 | Median=0.1133 px | P95=0.2224 px
+Pair 007 | Median=0.1236 px | P95=0.2880 px
+Pair 008 | Median=0.0776 px | P95=0.6701 px
+Pair 009 | Median=0.1171 px | P95=0.6061 px
+Pair 010 | Median=0.1124 px | P95=0.2660 px
+Pair 012 | Median=0.1330 px | P95=0.3621 px
+Pair 013 | Median=0.2033 px | P95=0.5346 px
+Pair 014 | Median=0.1684 px | P95=0.7345 px
+Pair 015 | Median=0.0853 px | P95=0.2791 px
+Pair 017 | Median=0.0752 px | P95=0.3017 px
+Pair 018 | Median=0.1037 px | P95=0.4280 px
+Pair 019 | Median=0.1350 px | P95=0.4552 px
+Pair 020 | Median=0.0976 px | P95=0.3329 px
+Pair 022 | Median=0.0914 px | P95=0.2061 px
+Pair 023 | Median=0.0941 px | P95=0.2543 px
+Pair 024 | Median=0.0891 px | P95=0.1970 px
+Pair 025 | Median=0.0666 px | P95=0.1956 px
+Pair 027 | Median=0.1286 px | P95=0.3588 px
+Pair 028 | Median=0.1406 px | P95=0.3062 px
+Pair 029 | Median=0.1030 px | P95=0.5067 px
+Pair 030 | Median=0.1233 px | P95=0.5129 px
+Pair 032 | Median=0.1418 px | P95=0.3495 px
+Pair 033 | Median=0.1001 px | P95=0.4798 px
+Pair 034 | Median=0.1107 px | P95=0.2707 px
+Pair 035 | Median=0.1665 px | P95=0.4406 px
+Pair 037 | Median=0.1661 px | P95=0.4638 px
+Pair 038 | Median=0.1822 px | P95=0.4306 px
+Pair 039 | Median=0.2481 px | P95=0.8263 px
+Pair 040 | Median=0.0798 px | P95=0.2748 px
+Pair 042 | Median=0.1035 px | P95=0.2360 px
+Pair 043 | Median=0.1257 px | P95=0.2700 px
+Pair 044 | Median=0.1111 px | P95=0.3035 px
+Pair 045 | Median=0.1180 px | P95=0.2663 px
+Pair 047 | Median=0.1132 px | P95=0.2326 px
+Pair 048 | Median=0.0937 px | P95=0.3013 px
+Pair 049 | Median=0.1149 px | P95=0.2737 px
+Pair 050 | Median=0.1124 px | P95=0.3590 px
+Pair 052 | Median=0.1581 px | P95=0.3616 px
+Pair 053 | Median=0.1031 px | P95=0.4628 px
+Pair 054 | Median=0.1066 px | P95=0.3723 px
+Pair 055 | Median=0.1249 px | P95=0.4950 px
+Pair 057 | Median=0.1264 px | P95=0.5831 px
+Pair 058 | Median=0.1440 px | P95=0.4283 px
+Pair 059 | Median=0.1680 px | P95=0.3988 px
+Pair 060 | Median=0.1422 px | P95=0.4279 px
+Pair 062 | Median=0.1407 px | P95=0.4944 px
+Pair 063 | Median=0.1817 px | P95=0.4199 px
+Pair 064 | Median=0.1445 px | P95=0.3491 px
+Pair 065 | Median=0.1536 px | P95=0.4581 px
+Pair 067 | Median=0.2028 px | P95=0.5322 px
+Pair 068 | Median=0.1581 px | P95=0.4953 px
+Pair 069 | Median=0.2012 px | P95=0.5166 px
+Pair 070 | Median=0.1425 px | P95=0.4228 px
+
+SUMMARY
+Pairs: 56
+Corners: 3024
+Signed mean: 0.000238 px
+MAE: 0.157657 px
+Median: 0.123405 px
+RMS: 0.212051 px
+P95: 0.429421 px
+Maximum: 1.230240 px
+Within 0.5 px: 96.89%
+Within 1.0 px: 99.87%
+Within 2.0 px: 100.00%
+Within 3.0 px: 100.00%
+Positive disparities: 100.00%
+
+=== OLD CALIBRATION - VALIDATION ===
+Pair 001 | Median=6.2568 px | P95=8.5363 px
+Pair 006 | Median=7.6407 px | P95=9.9896 px
+Pair 011 | Median=6.2111 px | P95=7.6527 px
+Pair 016 | Median=7.1809 px | P95=8.7210 px
+Pair 021 | Median=7.1026 px | P95=8.7740 px
+Pair 026 | Median=10.6961 px | P95=11.6048 px
+Pair 031 | Median=7.8363 px | P95=10.8470 px
+Pair 036 | Median=6.8688 px | P95=9.9134 px
+Pair 041 | Median=7.6342 px | P95=9.2029 px
+Pair 046 | Median=9.8212 px | P95=10.8837 px
+Pair 051 | Median=10.8870 px | P95=11.7107 px
+Pair 056 | Median=6.6346 px | P95=10.0336 px
+Pair 061 | Median=4.6902 px | P95=6.8337 px
+Pair 066 | Median=7.7942 px | P95=9.6558 px
+Pair 071 | Median=8.8611 px | P95=11.0427 px
+
+SUMMARY
+Pairs: 15
+Corners: 810
+Signed mean: 7.568596 px
+MAE: 7.569763 px
+Median: 7.610931 px
+RMS: 7.902431 px
+P95: 11.100927 px
+Maximum: 11.892426 px
+Within 0.5 px: 0.25%
+Within 1.0 px: 0.25%
+Within 2.0 px: 0.86%
+Within 3.0 px: 2.96%
+Positive disparities: 100.00%
+
+=== NEW CALIBRATION - VALIDATION ===
+Pair 001 | Median=0.0985 px | P95=0.5461 px
+Pair 006 | Median=0.1271 px | P95=0.2826 px
+Pair 011 | Median=0.0808 px | P95=0.2353 px
+Pair 016 | Median=0.0945 px | P95=0.2565 px
+Pair 021 | Median=0.0934 px | P95=0.2215 px
+Pair 026 | Median=0.1105 px | P95=0.3219 px
+Pair 031 | Median=0.0828 px | P95=0.2936 px
+Pair 036 | Median=0.1454 px | P95=0.4922 px
+Pair 041 | Median=0.0629 px | P95=0.2505 px
+Pair 046 | Median=0.0914 px | P95=0.3197 px
+Pair 051 | Median=0.1324 px | P95=0.3558 px
+Pair 056 | Median=0.1107 px | P95=0.5786 px
+Pair 061 | Median=0.1740 px | P95=0.5627 px
+Pair 066 | Median=0.1696 px | P95=0.7436 px
+Pair 071 | Median=0.1481 px | P95=0.4051 px
+
+SUMMARY
+Pairs: 15
+Corners: 810
+Signed mean: 0.003462 px
+MAE: 0.147415 px
+Median: 0.107468 px
+RMS: 0.201285 px
+P95: 0.419657 px
+Maximum: 1.048569 px
+Within 0.5 px: 96.79%
+Within 1.0 px: 99.88%
+Within 2.0 px: 100.00%
+Within 3.0 px: 100.00%
+Positive disparities: 100.00%
+
+========== FINAL COMPARISON ==========
+Old median: 7.610931 px
+New median: 0.107468 px
+Old P95: 11.100927 px
+New P95: 0.419657 px
+
+New calibration saved:
+/home/ardupilot/StereoVision-UAV-Independent/calibration/stereo_20261223-204406.npz
+
+Previous calibration was NOT modified.

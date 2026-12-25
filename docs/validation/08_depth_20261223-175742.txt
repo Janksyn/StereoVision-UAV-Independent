@@ -1,0 +1,28 @@
+========== DEPTH BENCHMARK ==========
+
+XYZ
+Measurements: 400
+Mean wall: 3.3463 ms
+P95 wall: 3.3592 ms
+Mean CPU: 3.3480 ms
+
+DIRECT_Z
+Measurements: 400
+Mean wall: 0.3314 ms
+P95 wall: 0.3379 ms
+Mean CPU: 0.3331 ms
+
+========== NUMERICAL EQUIVALENCE ==========
+Compared pixels: 1269487
+MAE: 0.000113 mm
+P95: 0.000477 mm
+Maximum: 0.030518 mm
+Invalid pixel masks: identical
+
+CPU reduction: +90.05%
+
+========== OUTPUT MEMORY ==========
+XYZ: 750.00 KiB
+DIRECT_Z: 250.00 KiB
+
+BENCHMARK COMPLETE

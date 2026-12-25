@@ -1,0 +1,42 @@
+Capturing real stereo images...
+[0:32:30.050182727] [17832]  INFO Camera camera_manager.cpp:340 libcamera v0.8.0+rpt20261104
+[0:32:30.061665131] [17844]  INFO RPI pisp.cpp:725 libpisp version v1.8.0 04-11-2026 (13:34:35)
+[0:32:30.070290453] [17844]  INFO IPAProxy ipa_proxy.cpp:184 Using tuning file /usr/share/libcamera/ipa/rpi/pisp/ov9281_mono.json
+[0:32:30.071329475] [17844]  INFO Camera camera_manager.cpp:223 Adding camera '/base/axi/pcie@1000120000/rp1/i2c@88000/ov9281@60' for pipeline handler rpi/pisp
+[0:32:30.071341364] [17844]  INFO RPI pisp.cpp:1186 Registered camera /base/axi/pcie@1000120000/rp1/i2c@88000/ov9281@60 to CFE device /dev/media3 and ISP device /dev/media0 using PiSP variant BCM2712_C0
+[0:32:30.071375086] [17844]  INFO RPI pisp.cpp:725 libpisp version v1.8.0 04-11-2026 (13:34:35)
+[0:32:30.072714775] [17844]  INFO IPAProxy ipa_proxy.cpp:184 Using tuning file /usr/share/libcamera/ipa/rpi/pisp/ov9281_mono.json
+[0:32:30.073620056] [17844]  INFO Camera camera_manager.cpp:223 Adding camera '/base/axi/pcie@1000120000/rp1/i2c@80000/ov9281@60' for pipeline handler rpi/pisp
+[0:32:30.073628907] [17844]  INFO RPI pisp.cpp:1186 Registered camera /base/axi/pcie@1000120000/rp1/i2c@80000/ov9281@60 to CFE device /dev/media4 and ISP device /dev/media1 using PiSP variant BCM2712_C0
+[0:32:30.077485345] [17832]  INFO Camera camera.cpp:1216 configuring streams: (0) 640x400-YUV420/SMPTE170M (1) 640x400-MONO_PISP_COMP1/RAW
+[0:32:30.077553234] [17844]  INFO RPI pisp.cpp:1502 Sensor: /base/axi/pcie@1000120000/rp1/i2c@80000/ov9281@60 - Selected sensor format: 640x400-Y10_1X10/RAW - Selected CFE format: 640x400-PC1M/RAW/Linear/Rec601/Limited
+[0:32:30.079590999] [17832]  INFO Camera camera.cpp:1216 configuring streams: (0) 640x400-YUV420/SMPTE170M (1) 640x400-MONO_PISP_COMP1/RAW
+[0:32:30.079672259] [17844]  INFO RPI pisp.cpp:1502 Sensor: /base/axi/pcie@1000120000/rp1/i2c@88000/ov9281@60 - Selected sensor format: 640x400-Y10_1X10/RAW - Selected CFE format: 640x400-PC1M/RAW/Linear/Rec601/Limited
+[0:32:30.081764080] [17849]  INFO IPARPI ipa_base.cpp:1512 Sync mode set to client
+[0:32:30.126737268] [17851]  INFO IPARPI ipa_base.cpp:1509 Sync mode set to server
+[0:32:36.844144411] [17851]  INFO RPiSync sync.cpp:232 *** Sync achieved! Difference 0us
+[0:32:36.844161115] [17849]  INFO RPiSync sync.cpp:281 *** Sync achieved! Difference -14us
+Captured pairs: 20
+
+========== RECTIFICATION BENCHMARK ==========
+
+FLOAT
+Measurements: 400
+Mean wall: 2.4992 ms
+P95 wall: 3.0297 ms
+Mean CPU: 4.9614 ms
+Map memory: 3.9062 MiB
+
+FIXED
+Measurements: 400
+Mean wall: 2.0007 ms
+P95 wall: 2.5899 ms
+Mean CPU: 3.9433 ms
+Map memory: 2.9297 MiB
+
+========== NUMERICAL COMPARISON ==========
+Compared pixels: 10240000
+MAE: 0.00000000
+Maximum difference: 0
+Different pixels: 0.000000%
+CPU reduction: +20.52%

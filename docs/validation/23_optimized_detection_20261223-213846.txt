@@ -1,0 +1,61 @@
+
+=================================================================
+SCENE 1: 21_obstacles_20261223-213132-040536.npz
+V1: Obstacles=5 | Assigned pixels=24115
+V2: Obstacles=6 | Assigned pixels=24028
+V3: Obstacles=6 | Assigned pixels=24028
+
+V2/V3 equivalence:
+Segmentation: True
+Valid mask: True
+Unknown mask: True
+Obstacle geometry: True
+
+BENCHMARK
+V1 | Wall mean=6.829 ms | P95=8.676 ms | CPU mean=8.298 ms
+V2 | Wall mean=16.929 ms | P95=20.491 ms | CPU mean=21.311 ms
+V3 | Wall mean=13.096 ms | P95=16.199 ms | CPU mean=17.212 ms
+V3 CPU reduction vs V2: 19.23%
+
+=================================================================
+SCENE 2: 21_obstacles_20261223-213137-637892.npz
+V1: Obstacles=3 | Assigned pixels=23818
+V2: Obstacles=4 | Assigned pixels=23801
+V3: Obstacles=4 | Assigned pixels=23801
+
+V2/V3 equivalence:
+Segmentation: True
+Valid mask: True
+Unknown mask: True
+Obstacle geometry: True
+
+BENCHMARK
+V1 | Wall mean=5.507 ms | P95=5.622 ms | CPU mean=6.994 ms
+V2 | Wall mean=14.800 ms | P95=14.975 ms | CPU mean=19.167 ms
+V3 | Wall mean=10.848 ms | P95=10.997 ms | CPU mean=14.998 ms
+V3 CPU reduction vs V2: 21.75%
+
+=================================================================
+SCENE 3: 21_obstacles_20261223-213230-842099.npz
+V1: Obstacles=6 | Assigned pixels=23795
+V2: Obstacles=7 | Assigned pixels=23722
+V3: Obstacles=7 | Assigned pixels=23722
+
+V2/V3 equivalence:
+Segmentation: True
+Valid mask: True
+Unknown mask: True
+Obstacle geometry: True
+
+BENCHMARK
+V1 | Wall mean=7.123 ms | P95=8.233 ms | CPU mean=8.644 ms
+V2 | Wall mean=16.575 ms | P95=19.608 ms | CPU mean=20.985 ms
+V3 | Wall mean=12.166 ms | P95=14.596 ms | CPU mean=16.249 ms
+V3 CPU reduction vs V2: 22.57%
+
+========== CONSOLIDATED BENCHMARK ==========
+V1 | Samples=450 | Wall mean=6.486 ms | P95=7.901 ms | CPU mean=7.979 ms
+V2 | Samples=450 | Wall mean=16.102 ms | P95=19.443 ms | CPU mean=20.488 ms
+V3 | Samples=450 | Wall mean=12.037 ms | P95=14.755 ms | CPU mean=16.153 ms
+V3 CPU change vs V1: +102.45%
+V3 CPU change vs V2: -21.16%

@@ -1,0 +1,13 @@
+========== LIVE DETECTION VALIDATION ==========
+Calibration: stereo_20261223-204406.npz
+Frames: 3707
+FPS: 14.997
+CPU (one-core equivalent): 114.88%
+Processing mean: 30.300 ms
+Processing P95: 38.388 ms
+Detection mean: 8.986 ms
+Detection P95: 13.071 ms
+Cycle mean: 66.667 ms
+Cycle P95: 72.158 ms
+Coverage mean: 26.16%
+Obstacles mean: 5.23

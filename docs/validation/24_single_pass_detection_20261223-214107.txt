@@ -1,0 +1,74 @@
+
+=================================================================
+SCENE 1: 21_obstacles_20261223-213132-040536.npz
+V1: Obstacles=5 | Assigned pixels=24115
+V2: Obstacles=6 | Assigned pixels=24028
+V3: Obstacles=6 | Assigned pixels=24028
+V4: Obstacles=6 | Assigned pixels=24028
+
+V3/V4 equivalence:
+Segmentation: True
+Valid mask: True
+Unknown mask: True
+Obstacle geometry: True
+
+BENCHMARK
+V1 | Wall mean=6.733 ms | P95=9.433 ms | CPU mean=8.234 ms
+V2 | Wall mean=16.845 ms | P95=21.418 ms | CPU mean=21.189 ms
+V3 | Wall mean=12.966 ms | P95=17.744 ms | CPU mean=17.118 ms
+V4 | Wall mean=11.890 ms | P95=15.731 ms | CPU mean=14.716 ms
+V4 CPU reduction vs V3: 14.04%
+
+=================================================================
+SCENE 2: 21_obstacles_20261223-213137-637892.npz
+V1: Obstacles=3 | Assigned pixels=23818
+V2: Obstacles=4 | Assigned pixels=23801
+V3: Obstacles=4 | Assigned pixels=23801
+V4: Obstacles=4 | Assigned pixels=23801
+
+V3/V4 equivalence:
+Segmentation: True
+Valid mask: True
+Unknown mask: True
+Obstacle geometry: True
+
+BENCHMARK
+V1 | Wall mean=5.606 ms | P95=6.809 ms | CPU mean=7.119 ms
+V2 | Wall mean=14.854 ms | P95=17.893 ms | CPU mean=19.263 ms
+V3 | Wall mean=10.949 ms | P95=13.458 ms | CPU mean=15.103 ms
+V4 | Wall mean=9.911 ms | P95=11.576 ms | CPU mean=12.795 ms
+V4 CPU reduction vs V3: 15.28%
+
+=================================================================
+SCENE 3: 21_obstacles_20261223-213230-842099.npz
+V1: Obstacles=6 | Assigned pixels=23795
+V2: Obstacles=7 | Assigned pixels=23722
+V3: Obstacles=7 | Assigned pixels=23722
+V4: Obstacles=7 | Assigned pixels=23722
+
+V3/V4 equivalence:
+Segmentation: True
+Valid mask: True
+Unknown mask: True
+Obstacle geometry: True
+
+BENCHMARK
+V1 | Wall mean=7.034 ms | P95=7.960 ms | CPU mean=8.561 ms
+V2 | Wall mean=16.321 ms | P95=18.488 ms | CPU mean=20.735 ms
+V3 | Wall mean=11.854 ms | P95=13.547 ms | CPU mean=15.960 ms
+V4 | Wall mean=11.094 ms | P95=12.980 ms | CPU mean=13.949 ms
+V4 CPU reduction vs V3: 12.60%
+
+========== CONSOLIDATED BENCHMARK ==========
+V1 | Samples=450 | Wall mean=6.458 ms | P95=7.960 ms | CPU mean=7.971 ms
+V2 | Samples=450 | Wall mean=16.006 ms | P95=19.135 ms | CPU mean=20.396 ms
+V3 | Samples=450 | Wall mean=11.923 ms | P95=14.731 ms | CPU mean=16.060 ms
+V4 | Samples=450 | Wall mean=10.965 ms | P95=13.670 ms | CPU mean=13.820 ms
+V4 WALL change vs V1: +69.79%
+V4 CPU change vs V1: +73.37%
+V4 WALL change vs V2: -31.50%
+V4 CPU change vs V2: -32.24%
+V4 WALL change vs V3: -8.03%
+V4 CPU change vs V3: -13.95%
+
+All equivalence checks: PASS

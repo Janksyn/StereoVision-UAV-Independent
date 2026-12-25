@@ -1,0 +1,32 @@
+========== LIGHTWEIGHT VALIDATION ==========
+Calibration: stereo_20261223-204406.npz
+Disparities: 64
+Threads: 1
+WLS: Disabled
+Range: 1.20 - 20.00 m
+
+========== HEADLESS ==========
+Frames: 450
+FPS: 15.006
+CPU (one-core equivalent): 60.05%
+Rectification mean: 0.927 ms
+SGBM mean: 13.631 ms
+Detection mean: 22.856 ms
+Processing mean: 37.418 ms
+Processing P95: 43.982 ms
+Visualization mean: 0.000 ms
+Coverage mean: 31.25%
+Obstacles mean: 105.02
+
+========== VISUAL ==========
+Frames: 425
+FPS: 14.200
+CPU (one-core equivalent): 77.80%
+Rectification mean: 0.951 ms
+SGBM mean: 13.744 ms
+Detection mean: 23.440 ms
+Processing mean: 38.141 ms
+Processing P95: 45.997 ms
+Visualization mean: 20.544 ms
+Coverage mean: 31.06%
+Obstacles mean: 105.27

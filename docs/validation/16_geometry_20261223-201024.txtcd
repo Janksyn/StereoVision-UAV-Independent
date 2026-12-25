@@ -1,0 +1,31 @@
+
+=== INDIVIDUAL REPROJECTION ===
+LEFT: RMS=0.155726 px
+RIGHT: RMS=0.133382 px
+
+=== RELATIVE ROTATION (degrees) ===
+Stored: [-0.85145073 -0.50910942 -1.44156593]
+Current: [ 3.24696176 -2.47057202 -0.2945772 ]
+Difference: [ 4.04643769 -2.06512802  1.18064559]
+
+=== TRANSLATION (mm) ===
+Stored: [-1.89509193e+02  9.45144466e-02 -9.68438856e+00]
+Current: [-156.93537787   36.5618818    -7.96174779]
+
+=== STORED RECTIFICATION ===
+Signed mean: 8.2508 px
+Absolute median: 8.2999 px
+P95: 9.7554 px
+Offset: 8.250835 px
+Horizontal slope: -0.019564 px/px
+Vertical slope: 0.018123 px/px
+Nonlinear residual RMS: 0.110546 px
+
+=== CURRENT POSE RECTIFICATION ===
+Signed mean: 0.0008 px
+Absolute median: 0.1642 px
+P95: 0.3055 px
+Offset: 0.000812 px
+Horizontal slope: 0.001137 px/px
+Vertical slope: -0.001153 px/px
+Nonlinear residual RMS: 0.163681 px

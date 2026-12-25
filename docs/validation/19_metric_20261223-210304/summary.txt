@@ -1,0 +1,25 @@
+========== CONSOLIDATED METRIC VALIDATION ==========
+Calibration: stereo_20261223-204406.npz
+Confidence threshold: 128
+Frames per measurement: 30
+
+Measurement 01 | Reference=0.600 m | RAW | Valid=30/30 | Coverage=72.64% | Bias=+32.59 mm | MAE=32.59 mm | RMSE=32.59 mm | STD=0.20 mm
+Measurement 01 | Reference=0.600 m | WLS | Valid=30/30 | Coverage=72.64% | Bias=+32.79 mm | MAE=32.79 mm | RMSE=32.79 mm | STD=0.18 mm
+Measurement 02 | Reference=0.700 m | RAW | Valid=30/30 | Coverage=56.03% | Bias=-3.85 mm | MAE=3.85 mm | RMSE=3.86 mm | STD=0.28 mm
+Measurement 02 | Reference=0.700 m | WLS | Valid=30/30 | Coverage=56.03% | Bias=-3.50 mm | MAE=3.50 mm | RMSE=3.51 mm | STD=0.28 mm
+Measurement 03 | Reference=0.800 m | RAW | Valid=30/30 | Coverage=73.57% | Bias=+6.74 mm | MAE=6.74 mm | RMSE=6.76 mm | STD=0.42 mm
+Measurement 03 | Reference=0.800 m | WLS | Valid=30/30 | Coverage=73.57% | Bias=+6.50 mm | MAE=6.50 mm | RMSE=6.53 mm | STD=0.65 mm
+Measurement 04 | Reference=0.800 m | RAW | Valid=30/30 | Coverage=36.75% | Bias=-1.34 mm | MAE=1.39 mm | RMSE=1.45 mm | STD=0.58 mm
+Measurement 04 | Reference=0.800 m | WLS | Valid=30/30 | Coverage=36.75% | Bias=-0.58 mm | MAE=0.72 mm | RMSE=0.84 mm | STD=0.61 mm
+Measurement 05 | Reference=0.900 m | RAW | Valid=30/30 | Coverage=43.70% | Bias=+2.27 mm | MAE=2.27 mm | RMSE=2.29 mm | STD=0.33 mm
+Measurement 05 | Reference=0.900 m | WLS | Valid=30/30 | Coverage=43.70% | Bias=+2.44 mm | MAE=2.44 mm | RMSE=2.46 mm | STD=0.30 mm
+Measurement 06 | Reference=1.000 m | RAW | Valid=30/30 | Coverage=79.75% | Bias=+29.32 mm | MAE=29.32 mm | RMSE=29.33 mm | STD=0.40 mm
+Measurement 06 | Reference=1.000 m | WLS | Valid=30/30 | Coverage=79.75% | Bias=+29.20 mm | MAE=29.20 mm | RMSE=29.21 mm | STD=0.45 mm
+Measurement 07 | Reference=1.100 m | RAW | Valid=30/30 | Coverage=46.04% | Bias=+39.45 mm | MAE=39.45 mm | RMSE=39.45 mm | STD=0.00 mm
+Measurement 07 | Reference=1.100 m | WLS | Valid=30/30 | Coverage=46.04% | Bias=+38.97 mm | MAE=38.97 mm | RMSE=38.98 mm | STD=0.62 mm
+Measurement 08 | Reference=1.200 m | RAW | Valid=30/30 | Coverage=80.45% | Bias=+29.66 mm | MAE=29.66 mm | RMSE=29.67 mm | STD=0.59 mm
+Measurement 08 | Reference=1.200 m | WLS | Valid=30/30 | Coverage=80.45% | Bias=+28.47 mm | MAE=28.47 mm | RMSE=28.48 mm | STD=0.71 mm
+Measurement 09 | Reference=1.300 m | RAW | Valid=30/30 | Coverage=71.00% | Bias=+31.84 mm | MAE=31.84 mm | RMSE=31.86 mm | STD=1.09 mm
+Measurement 09 | Reference=1.300 m | WLS | Valid=30/30 | Coverage=71.00% | Bias=+33.29 mm | MAE=33.29 mm | RMSE=33.30 mm | STD=0.92 mm
+Measurement 10 | Reference=1.400 m | RAW | Valid=30/30 | Coverage=91.95% | Bias=+81.28 mm | MAE=81.28 mm | RMSE=81.28 mm | STD=0.00 mm
+Measurement 10 | Reference=1.400 m | WLS | Valid=30/30 | Coverage=91.95% | Bias=+83.07 mm | MAE=83.07 mm | RMSE=83.07 mm | STD=0.34 mm

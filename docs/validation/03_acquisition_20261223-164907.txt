@@ -1,0 +1,41 @@
+[0:29:40.169416935] [15985]  INFO Camera camera_manager.cpp:340 libcamera v0.8.0+rpt20261104
+[0:29:40.187547709] [16024]  INFO RPI pisp.cpp:725 libpisp version v1.8.0 04-11-2026 (13:34:35)
+[0:29:40.201699569] [16024]  INFO IPAProxy ipa_proxy.cpp:184 Using tuning file /usr/share/libcamera/ipa/rpi/pisp/ov9281_mono.json
+[0:29:40.202980404] [16024]  INFO Camera camera_manager.cpp:223 Adding camera '/base/axi/pcie@1000120000/rp1/i2c@88000/ov9281@60' for pipeline handler rpi/pisp
+[0:29:40.203002108] [16024]  INFO RPI pisp.cpp:1186 Registered camera /base/axi/pcie@1000120000/rp1/i2c@88000/ov9281@60 to CFE device /dev/media3 and ISP device /dev/media0 using PiSP variant BCM2712_C0
+[0:29:40.203045738] [16024]  INFO RPI pisp.cpp:725 libpisp version v1.8.0 04-11-2026 (13:34:35)
+[0:29:40.204702611] [16024]  INFO IPAProxy ipa_proxy.cpp:184 Using tuning file /usr/share/libcamera/ipa/rpi/pisp/ov9281_mono.json
+[0:29:40.206079392] [16024]  INFO Camera camera_manager.cpp:223 Adding camera '/base/axi/pcie@1000120000/rp1/i2c@80000/ov9281@60' for pipeline handler rpi/pisp
+[0:29:40.206297577] [16024]  INFO RPI pisp.cpp:1186 Registered camera /base/axi/pcie@1000120000/rp1/i2c@80000/ov9281@60 to CFE device /dev/media4 and ISP device /dev/media1 using PiSP variant BCM2712_C0
+[0:29:40.215030593] [15985]  INFO Camera camera.cpp:1216 configuring streams: (0) 640x400-YUV420/SMPTE170M (1) 640x400-MONO_PISP_COMP1/RAW
+[0:29:40.215229946] [16024]  INFO RPI pisp.cpp:1502 Sensor: /base/axi/pcie@1000120000/rp1/i2c@80000/ov9281@60 - Selected sensor format: 640x400-Y10_1X10/RAW - Selected CFE format: 640x400-PC1M/RAW/Linear/Rec601/Limited
+[0:29:40.218309433] [15985]  INFO Camera camera.cpp:1216 configuring streams: (0) 640x400-YUV420/SMPTE170M (1) 640x400-MONO_PISP_COMP1/RAW
+[0:29:40.218526155] [16024]  INFO RPI pisp.cpp:1502 Sensor: /base/axi/pcie@1000120000/rp1/i2c@88000/ov9281@60 - Selected sensor format: 640x400-Y10_1X10/RAW - Selected CFE format: 640x400-PC1M/RAW/Linear/Rec601/Limited
+[0:29:40.228137710] [16030]  INFO IPARPI ipa_base.cpp:1512 Sync mode set to client
+[0:29:40.280112861] [16035]  INFO IPARPI ipa_base.cpp:1509 Sync mode set to server
+Waiting for synchronization...
+[0:29:47.004705134] [16035]  INFO RPiSync sync.cpp:232 *** Sync achieved! Difference 0us
+[0:29:47.004733542] [16030]  INFO RPiSync sync.cpp:281 *** Sync achieved! Difference -16us
+Pairs:  30 | Offset: +15.0 us | Discarded: 0
+Pairs:  60 | Offset: +16.0 us | Discarded: 0
+Pairs:  90 | Offset: +15.0 us | Discarded: 0
+Pairs: 120 | Offset: +17.0 us | Discarded: 0
+Pairs: 150 | Offset: +22.0 us | Discarded: 0
+Pairs: 180 | Offset: +24.0 us | Discarded: 0
+Pairs: 210 | Offset: +26.0 us | Discarded: 0
+Pairs: 240 | Offset: +33.0 us | Discarded: 0
+Pairs: 270 | Offset: +34.0 us | Discarded: 0
+Pairs: 300 | Offset: +37.0 us | Discarded: 0
+
+========== ACQUISITION VALIDATION ==========
+Accepted pairs: 300
+Discarded requests: 0
+Elapsed: 20.001 s
+Effective FPS: 14.999
+CPU utilization: 3.48%
+Mean signed offset: 23.580 us
+Mean absolute offset: 23.580 us
+Median absolute offset: 23.000 us
+RMS offset: 24.921 us
+P95 absolute offset: 36.000 us
+Maximum absolute offset: 64.000 us

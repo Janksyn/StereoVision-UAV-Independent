@@ -1,0 +1,8 @@
+OpenCV: 4.10.0
+Scenes: 3
+Disparities=32 | Threads=1 | Wall=22.084 ms | P95=22.840 ms | CPU=22.076 ms | SGBM=16.582 ms | WLS=5.474 ms | CPU at 15 FPS=33.11% | Equivalent=True
+Disparities=32 | Threads=2 | Wall=12.494 ms | P95=13.245 ms | CPU=24.977 ms | SGBM=8.776 ms | WLS=3.691 ms | CPU at 15 FPS=37.47% | Equivalent=True
+Disparities=32 | Threads=4 | Wall=7.458 ms | P95=7.522 ms | CPU=29.809 ms | SGBM=4.626 ms | WLS=2.804 ms | CPU at 15 FPS=44.71% | Equivalent=True
+Disparities=48 | Threads=1 | Wall=24.689 ms | P95=25.373 ms | CPU=24.681 ms | SGBM=19.624 ms | WLS=5.038 ms | CPU at 15 FPS=37.02% | Equivalent=True
+Disparities=48 | Threads=2 | Wall=13.873 ms | P95=14.723 ms | CPU=27.734 ms | SGBM=10.352 ms | WLS=3.493 ms | CPU at 15 FPS=41.60% | Equivalent=True
+Disparities=48 | Threads=4 | Wall=8.217 ms | P95=8.280 ms | CPU=32.844 ms | SGBM=5.471 ms | WLS=2.718 ms | CPU at 15 FPS=49.27% | Equivalent=True

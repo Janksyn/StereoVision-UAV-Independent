@@ -1,0 +1,58 @@
+Capturing stereo pairs...
+[0:33:35.398415311] [18752]  INFO Camera camera_manager.cpp:340 libcamera v0.8.0+rpt20261104
+[0:33:35.409900662] [18763]  INFO RPI pisp.cpp:725 libpisp version v1.8.0 04-11-2026 (13:34:35)
+[0:33:35.418558376] [18763]  INFO IPAProxy ipa_proxy.cpp:184 Using tuning file /usr/share/libcamera/ipa/rpi/pisp/ov9281_mono.json
+[0:33:35.419597583] [18763]  INFO Camera camera_manager.cpp:223 Adding camera '/base/axi/pcie@1000120000/rp1/i2c@88000/ov9281@60' for pipeline handler rpi/pisp
+[0:33:35.419608990] [18763]  INFO RPI pisp.cpp:1186 Registered camera /base/axi/pcie@1000120000/rp1/i2c@88000/ov9281@60 to CFE device /dev/media3 and ISP device /dev/media0 using PiSP variant BCM2712_C0
+[0:33:35.419641268] [18763]  INFO RPI pisp.cpp:725 libpisp version v1.8.0 04-11-2026 (13:34:35)
+[0:33:35.420995939] [18763]  INFO IPAProxy ipa_proxy.cpp:184 Using tuning file /usr/share/libcamera/ipa/rpi/pisp/ov9281_mono.json
+[0:33:35.421865275] [18763]  INFO Camera camera_manager.cpp:223 Adding camera '/base/axi/pcie@1000120000/rp1/i2c@80000/ov9281@60' for pipeline handler rpi/pisp
+[0:33:35.421874423] [18763]  INFO RPI pisp.cpp:1186 Registered camera /base/axi/pcie@1000120000/rp1/i2c@80000/ov9281@60 to CFE device /dev/media4 and ISP device /dev/media1 using PiSP variant BCM2712_C0
+[0:33:35.425619121] [18752]  INFO Camera camera.cpp:1216 configuring streams: (0) 640x400-YUV420/SMPTE170M (1) 640x400-MONO_PISP_COMP1/RAW
+[0:33:35.425687436] [18763]  INFO RPI pisp.cpp:1502 Sensor: /base/axi/pcie@1000120000/rp1/i2c@80000/ov9281@60 - Selected sensor format: 640x400-Y10_1X10/RAW - Selected CFE format: 640x400-PC1M/RAW/Linear/Rec601/Limited
+[0:33:35.427621108] [18752]  INFO Camera camera.cpp:1216 configuring streams: (0) 640x400-YUV420/SMPTE170M (1) 640x400-MONO_PISP_COMP1/RAW
+[0:33:35.427698386] [18763]  INFO RPI pisp.cpp:1502 Sensor: /base/axi/pcie@1000120000/rp1/i2c@88000/ov9281@60 - Selected sensor format: 640x400-Y10_1X10/RAW - Selected CFE format: 640x400-PC1M/RAW/Linear/Rec601/Limited
+[0:33:35.429762764] [18768]  INFO IPARPI ipa_base.cpp:1512 Sync mode set to client
+[0:33:35.474557463] [18770]  INFO IPARPI ipa_base.cpp:1509 Sync mode set to server
+[0:33:42.191993890] [18770]  INFO RPiSync sync.cpp:232 *** Sync achieved! Difference 0us
+[0:33:42.192026945] [18768]  INFO RPiSync sync.cpp:281 *** Sync achieved! Difference -17us
+Pair 01 | Matches:  37 | Before: 5.246 px | After: 3.589 px
+Pair 02 | Matches:  37 | Before: 8.144 px | After: 4.161 px
+Pair 03 | Matches:  35 | Before: 5.788 px | After: 4.288 px
+Pair 04 | Matches:  33 | Before: 5.151 px | After: 2.790 px
+Pair 05 | Matches:  38 | Before: 4.183 px | After: 2.617 px
+Pair 06 | Matches:  37 | Before: 3.567 px | After: 2.264 px
+Pair 07 | Matches:  36 | Before: 4.046 px | After: 2.557 px
+Pair 08 | Matches:  36 | Before: 4.891 px | After: 3.184 px
+Pair 09 | Matches:  30 | Before: 3.182 px | After: 1.888 px
+Pair 10 | Matches:  38 | Before: 3.628 px | After: 2.387 px
+Pair 11 | Matches:  37 | Before: 4.065 px | After: 2.201 px
+Pair 12 | Matches:  34 | Before: 4.700 px | After: 3.044 px
+Pair 13 | Matches:  35 | Before: 3.576 px | After: 2.154 px
+Pair 14 | Matches:  35 | Before: 2.394 px | After: 1.617 px
+Pair 15 | Matches:  33 | Before: 4.702 px | After: 4.300 px
+Pair 16 | Matches:  37 | Before: 4.442 px | After: 2.439 px
+Pair 17 | Matches:  36 | Before: 7.290 px | After: 6.098 px
+Pair 18 | Matches:  33 | Before: 3.461 px | After: 2.601 px
+Pair 19 | Matches:  37 | Before: 2.933 px | After: 1.653 px
+Pair 20 | Matches:  38 | Before: 3.980 px | After: 3.492 px
+
+========== EPIPOLAR VALIDATION ==========
+Evaluated pairs: 20
+Total correspondences: 712
+
+Metric                        Before       After
+Mean (px)                     8.6670      6.8980
+Median (px)                   4.5362      2.8017
+RMS (px)                     20.1182     22.9604
+P95 (px)                     18.2865     11.6651
+Maximum (px)                289.6395    335.0464
+
+Residual vertical error:
+Within 0.5 px: 19.10%
+Within 1.0 px: 32.02%
+Within 2.0 px: 44.94%
+Within 3.0 px: 51.54%
+
+Positive disparities: 96.77%
+Median disparity: 59.426 px

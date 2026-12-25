@@ -1,0 +1,14 @@
+OpenCV: 4.10.0
+Settings: MatchingSettings(disparity_count=128, window_size=1, uniqueness=10, speckle_area=100, speckle_tolerance=2, consistency_limit=1, derivative_limit=31, regularization=8000.0, edge_sensitivity=1.5)
+
+ Shift       Map  Coverage      Bias       MAE      RMSE       P95   Bad-1 %
+    20       RAW    59.378    0.0194    0.0350    0.0590    0.1250    0.0000
+    20       WLS    59.378    0.0192    0.0319    0.0542    0.1250    0.0000
+    40       RAW    59.419    0.0202    0.0353    0.0593    0.1250    0.0000
+    40       WLS    59.419    0.0200    0.0321    0.0547    0.1250    0.0000
+    60       RAW    59.375    0.0192    0.0341    0.0576    0.1250    0.0000
+    60       WLS    59.375    0.0189    0.0311    0.0533    0.1250    0.0000
+    80       RAW    59.441    0.0193    0.0355    0.0591    0.1250    0.0000
+    80       WLS    59.441    0.0191    0.0327    0.0546    0.1250    0.0000
+   100       RAW    59.375    0.0196    0.0351    0.0589    0.1250    0.0000
+   100       WLS    59.375    0.0194    0.0320    0.0543    0.1250    0.0000

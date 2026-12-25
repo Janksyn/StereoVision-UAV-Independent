@@ -1,0 +1,73 @@
+
+=================================================================
+SCENE 1: 21_obstacles_20261223-213132-040536.npz
+
+V1
+Obstacles: 5
+Assigned pixels: 24115
+ID=3 | Distance=1.479 m | Median=1.681 m | Area=22888 px | P95-P05=0.218 m
+ID=2 | Distance=1.771 m | Median=1.785 m | Area=146 px | P95-P05=0.065 m
+ID=1 | Distance=2.047 m | Median=2.075 m | Area=311 px | P95-P05=0.054 m
+ID=4 | Distance=2.554 m | Median=2.657 m | Area=129 px | P95-P05=0.138 m
+ID=5 | Distance=2.687 m | Median=2.730 m | Area=641 px | P95-P05=0.075 m
+
+V2
+Obstacles: 6
+Assigned pixels: 24028
+ID=1 | Distance=1.476 m | Median=1.485 m | Area=7471 px | P95-P05=0.051 m
+ID=2 | Distance=1.679 m | Median=1.686 m | Area=15330 px | P95-P05=0.019 m
+ID=3 | Distance=1.771 m | Median=1.785 m | Area=146 px | P95-P05=0.065 m
+ID=4 | Distance=2.047 m | Median=2.075 m | Area=311 px | P95-P05=0.054 m
+ID=5 | Distance=2.554 m | Median=2.657 m | Area=129 px | P95-P05=0.138 m
+ID=6 | Distance=2.687 m | Median=2.730 m | Area=641 px | P95-P05=0.075 m
+V1 timing | Mean=6.528 ms | P95=7.870 ms
+V2 timing | Mean=16.808 ms | P95=20.974 ms
+
+=================================================================
+SCENE 2: 21_obstacles_20261223-213137-637892.npz
+
+V1
+Obstacles: 3
+Assigned pixels: 23818
+ID=2 | Distance=1.479 m | Median=1.681 m | Area=23177 px | P95-P05=0.225 m
+ID=1 | Distance=1.914 m | Median=1.939 m | Area=351 px | P95-P05=0.064 m
+ID=3 | Distance=2.554 m | Median=2.582 m | Area=290 px | P95-P05=0.068 m
+
+V2
+Obstacles: 4
+Assigned pixels: 23801
+ID=1 | Distance=1.476 m | Median=1.485 m | Area=7336 px | P95-P05=0.050 m
+ID=2 | Distance=1.679 m | Median=1.686 m | Area=15824 px | P95-P05=0.029 m
+ID=3 | Distance=1.914 m | Median=1.939 m | Area=351 px | P95-P05=0.064 m
+ID=4 | Distance=2.554 m | Median=2.582 m | Area=290 px | P95-P05=0.068 m
+V1 timing | Mean=5.425 ms | P95=6.219 ms
+V2 timing | Mean=14.754 ms | P95=17.257 ms
+
+=================================================================
+SCENE 3: 21_obstacles_20261223-213230-842099.npz
+
+V1
+Obstacles: 6
+Assigned pixels: 23795
+ID=6 | Distance=1.198 m | Median=1.225 m | Area=748 px | P95-P05=0.052 m
+ID=5 | Distance=1.209 m | Median=1.238 m | Area=274 px | P95-P05=0.038 m
+ID=1 | Distance=1.481 m | Median=1.671 m | Area=20978 px | P95-P05=0.230 m
+ID=4 | Distance=1.491 m | Median=1.498 m | Area=1247 px | P95-P05=0.034 m
+ID=2 | Distance=1.965 m | Median=1.998 m | Area=345 px | P95-P05=0.067 m
+ID=3 | Distance=2.610 m | Median=2.628 m | Area=203 px | P95-P05=0.029 m
+
+V2
+Obstacles: 7
+Assigned pixels: 23722
+ID=1 | Distance=1.198 m | Median=1.225 m | Area=748 px | P95-P05=0.052 m
+ID=2 | Distance=1.209 m | Median=1.238 m | Area=274 px | P95-P05=0.038 m
+ID=3 | Distance=1.478 m | Median=1.481 m | Area=4494 px | P95-P05=0.077 m
+ID=5 | Distance=1.491 m | Median=1.498 m | Area=1247 px | P95-P05=0.034 m
+ID=4 | Distance=1.671 m | Median=1.695 m | Area=16411 px | P95-P05=0.038 m
+ID=6 | Distance=1.965 m | Median=1.998 m | Area=345 px | P95-P05=0.067 m
+ID=7 | Distance=2.610 m | Median=2.628 m | Area=203 px | P95-P05=0.029 m
+V1 timing | Mean=6.899 ms | P95=6.976 ms
+V2 timing | Mean=16.164 ms | P95=16.265 ms
+
+Comparison saved: /home/ardupilot/StereoVision-UAV-Independent/docs/validation/22_detector_comparison_20261223-213634.png
+Press any key to close.

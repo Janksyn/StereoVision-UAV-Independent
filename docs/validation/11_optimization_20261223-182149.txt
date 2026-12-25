@@ -1,0 +1,125 @@
+Waiting for synchronization...
+[0:29:37.836202343] [15712]  INFO Camera camera_manager.cpp:340 libcamera v0.8.0+rpt20261104
+[0:29:37.848136564] [15719]  INFO RPI pisp.cpp:725 libpisp version v1.8.0 04-11-2026 (13:34:35)
+[0:29:37.857036878] [15719]  INFO IPAProxy ipa_proxy.cpp:184 Using tuning file /usr/share/libcamera/ipa/rpi/pisp/ov9281_mono.json
+[0:29:37.858091267] [15719]  INFO Camera camera_manager.cpp:223 Adding camera '/base/axi/pcie@1000120000/rp1/i2c@88000/ov9281@60' for pipeline handler rpi/pisp
+[0:29:37.858103267] [15719]  INFO RPI pisp.cpp:1186 Registered camera /base/axi/pcie@1000120000/rp1/i2c@88000/ov9281@60 to CFE device /dev/media2 and ISP device /dev/media0 using PiSP variant BCM2712_C0
+[0:29:37.858134896] [15719]  INFO RPI pisp.cpp:725 libpisp version v1.8.0 04-11-2026 (13:34:35)
+[0:29:37.859474433] [15719]  INFO IPAProxy ipa_proxy.cpp:184 Using tuning file /usr/share/libcamera/ipa/rpi/pisp/ov9281_mono.json
+[0:29:37.860380026] [15719]  INFO Camera camera_manager.cpp:223 Adding camera '/base/axi/pcie@1000120000/rp1/i2c@80000/ov9281@60' for pipeline handler rpi/pisp
+[0:29:37.860389396] [15719]  INFO RPI pisp.cpp:1186 Registered camera /base/axi/pcie@1000120000/rp1/i2c@80000/ov9281@60 to CFE device /dev/media3 and ISP device /dev/media1 using PiSP variant BCM2712_C0
+[0:29:37.864679229] [15712]  INFO Camera camera.cpp:1216 configuring streams: (0) 640x400-YUV420/SMPTE170M (1) 640x400-MONO_PISP_COMP1/RAW
+[0:29:37.864756118] [15719]  INFO RPI pisp.cpp:1502 Sensor: /base/axi/pcie@1000120000/rp1/i2c@80000/ov9281@60 - Selected sensor format: 640x400-Y10_1X10/RAW - Selected CFE format: 640x400-PC1M/RAW/Linear/Rec601/Limited
+[0:29:37.866722044] [15712]  INFO Camera camera.cpp:1216 configuring streams: (0) 640x400-YUV420/SMPTE170M (1) 640x400-MONO_PISP_COMP1/RAW
+[0:29:37.866804321] [15719]  INFO RPI pisp.cpp:1502 Sensor: /base/axi/pcie@1000120000/rp1/i2c@88000/ov9281@60 - Selected sensor format: 640x400-Y10_1X10/RAW - Selected CFE format: 640x400-PC1M/RAW/Linear/Rec601/Limited
+[0:29:37.868535247] [15724]  INFO IPARPI ipa_base.cpp:1512 Sync mode set to client
+[0:29:37.913538742] [15726]  INFO IPARPI ipa_base.cpp:1509 Sync mode set to server
+[0:29:44.630952204] [15726]  INFO RPiSync sync.cpp:232 *** Sync achieved! Difference 0us
+[0:29:44.630987574] [15724]  INFO RPiSync sync.cpp:281 *** Sync achieved! Difference -15us
+
+========== AUTOMATIC OPTIMIZATION ==========
+Reference: 0.920 m
+ROI center: (173, 130)
+Captured pairs: 30
+Configurations: 29
+Dataset: /home/ardupilot/StereoVision-UAV-Independent/docs/validation/11_dataset_20261223-182202.npz
+
+[1/29] BASELINE
+  RAW | Frames: 29/30 | Coverage:   2.40% | MAE:    74.86 mm | STD:    50.64 mm | CPU:  38.02 ms
+  WLS | Frames: 29/30 | Coverage:   2.40% | MAE:    75.01 mm | STD:    40.82 mm | CPU:  38.02 ms
+[2/29] window_size=3
+  RAW | Frames:  9/30 | Coverage:   0.74% | MAE:   208.47 mm | STD:    55.51 mm | CPU:  41.72 ms
+  WLS | Frames:  9/30 | Coverage:   0.74% | MAE:   204.33 mm | STD:    54.87 mm | CPU:  41.72 ms
+[3/29] window_size=5
+  RAW | Frames:  0/30 | Coverage:   0.11% | MAE:      nan mm | STD:      nan mm | CPU:  43.69 ms
+  WLS | Frames:  0/30 | Coverage:   0.11% | MAE:      nan mm | STD:      nan mm | CPU:  43.69 ms
+[4/29] window_size=7
+  RAW | Frames:  0/30 | Coverage:   0.06% | MAE:      nan mm | STD:      nan mm | CPU:  40.16 ms
+  WLS | Frames:  0/30 | Coverage:   0.06% | MAE:      nan mm | STD:      nan mm | CPU:  40.16 ms
+[5/29] window_size=9
+  RAW | Frames:  0/30 | Coverage:   0.05% | MAE:      nan mm | STD:      nan mm | CPU:  40.88 ms
+  WLS | Frames:  0/30 | Coverage:   0.05% | MAE:      nan mm | STD:      nan mm | CPU:  40.88 ms
+[6/29] uniqueness=0
+  RAW | Frames: 29/30 | Coverage:   2.40% | MAE:    74.86 mm | STD:    50.64 mm | CPU:  37.98 ms
+  WLS | Frames: 29/30 | Coverage:   2.40% | MAE:    75.01 mm | STD:    40.82 mm | CPU:  37.98 ms
+[7/29] uniqueness=5
+  RAW | Frames: 29/30 | Coverage:   2.40% | MAE:    74.86 mm | STD:    50.64 mm | CPU:  37.97 ms
+  WLS | Frames: 29/30 | Coverage:   2.40% | MAE:    75.01 mm | STD:    40.82 mm | CPU:  37.97 ms
+[8/29] uniqueness=15
+  RAW | Frames: 29/30 | Coverage:   2.40% | MAE:    74.86 mm | STD:    50.64 mm | CPU:  37.97 ms
+  WLS | Frames: 29/30 | Coverage:   2.40% | MAE:    75.01 mm | STD:    40.82 mm | CPU:  37.97 ms
+[9/29] speckle_area=0
+  RAW | Frames: 29/30 | Coverage:   2.40% | MAE:    74.86 mm | STD:    50.64 mm | CPU:  37.97 ms
+  WLS | Frames: 29/30 | Coverage:   2.40% | MAE:    75.01 mm | STD:    40.82 mm | CPU:  37.97 ms
+[10/29] speckle_area=25
+  RAW | Frames: 29/30 | Coverage:   2.40% | MAE:    74.86 mm | STD:    50.64 mm | CPU:  38.00 ms
+  WLS | Frames: 29/30 | Coverage:   2.40% | MAE:    75.01 mm | STD:    40.82 mm | CPU:  38.00 ms
+[11/29] speckle_area=50
+  RAW | Frames: 29/30 | Coverage:   2.40% | MAE:    74.86 mm | STD:    50.64 mm | CPU:  38.57 ms
+  WLS | Frames: 29/30 | Coverage:   2.40% | MAE:    75.01 mm | STD:    40.82 mm | CPU:  38.57 ms
+[12/29] speckle_tolerance=1
+  RAW | Frames: 29/30 | Coverage:   2.40% | MAE:    74.86 mm | STD:    50.64 mm | CPU:  40.13 ms
+  WLS | Frames: 29/30 | Coverage:   2.40% | MAE:    75.01 mm | STD:    40.82 mm | CPU:  40.13 ms
+[13/29] speckle_tolerance=4
+  RAW | Frames: 29/30 | Coverage:   2.40% | MAE:    74.86 mm | STD:    50.64 mm | CPU:  38.38 ms
+  WLS | Frames: 29/30 | Coverage:   2.40% | MAE:    75.01 mm | STD:    40.82 mm | CPU:  38.38 ms
+[14/29] speckle_tolerance=8
+  RAW | Frames: 29/30 | Coverage:   2.40% | MAE:    74.86 mm | STD:    50.64 mm | CPU:  38.03 ms
+  WLS | Frames: 29/30 | Coverage:   2.40% | MAE:    75.01 mm | STD:    40.82 mm | CPU:  38.03 ms
+[15/29] consistency_limit=2
+  RAW | Frames: 29/30 | Coverage:   2.40% | MAE:    74.86 mm | STD:    50.64 mm | CPU:  38.00 ms
+  WLS | Frames: 29/30 | Coverage:   2.40% | MAE:    75.01 mm | STD:    40.82 mm | CPU:  38.00 ms
+[16/29] consistency_limit=5
+  RAW | Frames: 29/30 | Coverage:   2.40% | MAE:    74.86 mm | STD:    50.64 mm | CPU:  38.05 ms
+  WLS | Frames: 29/30 | Coverage:   2.40% | MAE:    75.01 mm | STD:    40.82 mm | CPU:  38.05 ms
+[17/29] consistency_limit=-1
+  RAW | Frames: 29/30 | Coverage:   2.40% | MAE:    74.86 mm | STD:    50.64 mm | CPU:  37.99 ms
+  WLS | Frames: 29/30 | Coverage:   2.40% | MAE:    75.01 mm | STD:    40.82 mm | CPU:  37.99 ms
+[18/29] derivative_limit=15
+  RAW | Frames: 26/30 | Coverage:   1.92% | MAE:    71.78 mm | STD:    45.65 mm | CPU:  37.98 ms
+  WLS | Frames: 26/30 | Coverage:   1.92% | MAE:    76.24 mm | STD:    42.37 mm | CPU:  37.98 ms
+[19/29] derivative_limit=63
+  RAW | Frames: 28/30 | Coverage:   2.42% | MAE:    53.58 mm | STD:     1.62 mm | CPU:  38.02 ms
+  WLS | Frames: 28/30 | Coverage:   2.42% | MAE:    58.14 mm | STD:    16.88 mm | CPU:  38.02 ms
+[20/29] regularization=2000.0
+  RAW | Frames: 29/30 | Coverage:   2.40% | MAE:    74.86 mm | STD:    50.64 mm | CPU:  38.88 ms
+  WLS | Frames: 29/30 | Coverage:   2.40% | MAE:    76.53 mm | STD:    45.65 mm | CPU:  38.88 ms
+[21/29] regularization=4000.0
+  RAW | Frames: 29/30 | Coverage:   2.40% | MAE:    74.86 mm | STD:    50.64 mm | CPU:  39.66 ms
+  WLS | Frames: 29/30 | Coverage:   2.40% | MAE:    75.56 mm | STD:    43.14 mm | CPU:  39.66 ms
+[22/29] regularization=16000.0
+  RAW | Frames: 29/30 | Coverage:   2.40% | MAE:    74.86 mm | STD:    50.64 mm | CPU:  39.10 ms
+  WLS | Frames: 29/30 | Coverage:   2.40% | MAE:    74.98 mm | STD:    38.29 mm | CPU:  39.10 ms
+[23/29] regularization=32000.0
+  RAW | Frames: 29/30 | Coverage:   2.40% | MAE:    74.86 mm | STD:    50.64 mm | CPU:  38.00 ms
+  WLS | Frames: 29/30 | Coverage:   2.40% | MAE:    75.08 mm | STD:    35.31 mm | CPU:  38.00 ms
+[24/29] edge_sensitivity=0.8
+  RAW | Frames: 29/30 | Coverage:   2.40% | MAE:    74.86 mm | STD:    50.64 mm | CPU:  37.93 ms
+  WLS | Frames: 29/30 | Coverage:   2.40% | MAE:    77.59 mm | STD:    49.12 mm | CPU:  37.93 ms
+[25/29] edge_sensitivity=1.0
+  RAW | Frames: 29/30 | Coverage:   2.40% | MAE:    74.86 mm | STD:    50.64 mm | CPU:  37.92 ms
+  WLS | Frames: 29/30 | Coverage:   2.40% | MAE:    77.36 mm | STD:    48.26 mm | CPU:  37.92 ms
+[26/29] edge_sensitivity=2.0
+  RAW | Frames: 29/30 | Coverage:   2.40% | MAE:    74.86 mm | STD:    50.64 mm | CPU:  38.01 ms
+  WLS | Frames: 29/30 | Coverage:   2.40% | MAE:    77.00 mm | STD:    32.42 mm | CPU:  38.01 ms
+[27/29] confidence=0
+  RAW | Frames: 30/30 | Coverage: 100.00% | MAE:    52.81 mm | STD:     0.61 mm | CPU:  38.01 ms
+  WLS | Frames: 30/30 | Coverage: 100.00% | MAE:    72.15 mm | STD:    14.19 mm | CPU:  38.01 ms
+[28/29] confidence=64
+  RAW | Frames: 29/30 | Coverage:   2.42% | MAE:    74.76 mm | STD:    46.16 mm | CPU:  37.97 ms
+  WLS | Frames: 29/30 | Coverage:   2.42% | MAE:    72.40 mm | STD:    33.92 mm | CPU:  37.97 ms
+[29/29] confidence=192
+  RAW | Frames: 29/30 | Coverage:   2.36% | MAE:    72.05 mm | STD:    49.13 mm | CPU:  40.02 ms
+  WLS | Frames: 29/30 | Coverage:   2.36% | MAE:    73.44 mm | STD:    40.44 mm | CPU:  40.02 ms
+
+========== HIGHEST COVERAGE ==========
+confidence=0              RAW | Coverage: 100.00% | MAE:    52.81 mm | STD:     0.61 mm
+confidence=0              WLS | Coverage: 100.00% | MAE:    72.15 mm | STD:    14.19 mm
+
+========== LOWEST MAE ==========
+confidence=0              RAW | MAE:    52.81 mm | Coverage: 100.00% | STD:     0.61 mm
+confidence=0              WLS | MAE:    72.15 mm | Coverage: 100.00% | STD:    14.19 mm
+
+OPTIMIZATION COMPLETE
+Report: /home/ardupilot/StereoVision-UAV-Independent/docs/validation/11_optimization_20261223-182202.csv
+Dataset: /home/ardupilot/StereoVision-UAV-Independent/docs/validation/11_dataset_20261223-182202.npz

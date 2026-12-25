@@ -1,0 +1,25 @@
+[0:26:09.699931771] [14267]  INFO Camera camera_manager.cpp:340 libcamera v0.8.0+rpt20261104
+[0:26:09.711394295] [14272]  INFO RPI pisp.cpp:725 libpisp version v1.8.0 04-11-2026 (13:34:35)
+[0:26:09.718745139] [14272]  INFO IPAProxy ipa_proxy.cpp:184 Using tuning file /usr/share/libcamera/ipa/rpi/pisp/ov9281_mono.json
+[0:26:09.719778453] [14272]  INFO Camera camera_manager.cpp:223 Adding camera '/base/axi/pcie@1000120000/rp1/i2c@88000/ov9281@60' for pipeline handler rpi/pisp
+[0:26:09.719794027] [14272]  INFO RPI pisp.cpp:1186 Registered camera /base/axi/pcie@1000120000/rp1/i2c@88000/ov9281@60 to CFE device /dev/media3 and ISP device /dev/media0 using PiSP variant BCM2712_C0
+[0:26:09.719828916] [14272]  INFO RPI pisp.cpp:725 libpisp version v1.8.0 04-11-2026 (13:34:35)
+[0:26:09.721202544] [14272]  INFO IPAProxy ipa_proxy.cpp:184 Using tuning file /usr/share/libcamera/ipa/rpi/pisp/ov9281_mono.json
+[0:26:09.722135080] [14272]  INFO Camera camera_manager.cpp:223 Adding camera '/base/axi/pcie@1000120000/rp1/i2c@80000/ov9281@60' for pipeline handler rpi/pisp
+[0:26:09.722146265] [14272]  INFO RPI pisp.cpp:1186 Registered camera /base/axi/pcie@1000120000/rp1/i2c@80000/ov9281@60 to CFE device /dev/media4 and ISP device /dev/media1 using PiSP variant BCM2712_C0
+[0:26:09.726183335] [14267]  INFO Camera camera.cpp:1216 configuring streams: (0) 640x400-YUV420/SMPTE170M (1) 640x400-MONO_PISP_COMP1/RAW
+[0:26:09.726250242] [14272]  INFO RPI pisp.cpp:1502 Sensor: /base/axi/pcie@1000120000/rp1/i2c@80000/ov9281@60 - Selected sensor format: 640x400-Y10_1X10/RAW - Selected CFE format: 640x400-PC1M/RAW/Linear/Rec601/Limited
+[0:26:09.728247481] [14267]  INFO Camera camera.cpp:1216 configuring streams: (0) 640x400-YUV420/SMPTE170M (1) 640x400-MONO_PISP_COMP1/RAW
+[0:26:09.728314629] [14272]  INFO RPI pisp.cpp:1502 Sensor: /base/axi/pcie@1000120000/rp1/i2c@88000/ov9281@60 - Selected sensor format: 640x400-Y10_1X10/RAW - Selected CFE format: 640x400-PC1M/RAW/Linear/Rec601/Limited
+[0:26:09.729876016] [14277]  INFO IPARPI ipa_base.cpp:1512 Sync mode set to client
+[0:26:09.774708134] [14279]  INFO IPARPI ipa_base.cpp:1509 Sync mode set to server
+Waiting for synchronization...
+Traceback (most recent call last):
+  File "/home/ardupilot/StereoVision-UAV-Independent/tests/validate_acquisition.py", line 20, in <module>
+    capture.read()
+    ~~~~~~~~~~~~^^
+  File "/home/ardupilot/StereoVision-UAV-Independent/stereo/acquisition.py", line 135, in read
+    raise TimeoutError(
+        "Unable to obtain synchronized stereo pair"
+    )
+TimeoutError: Unable to obtain synchronized stereo pair

@@ -1,0 +1,26 @@
+========== METRIC RECONSTRUCTION ==========
+Focal length: 443.480956 px
+Baseline: 0.189756503 m
+
+ Disparity    Expected(m)    Measured(m)      Error(mm)
+         8      10.519174      10.519175       0.000141
+        16       5.259587       5.259587       0.000071
+        32       2.629794       2.629794       0.000035
+        64       1.314897       1.314897       0.000018
+        96       0.876598       0.876598       0.000012
+       120       0.701278       0.701278       0.000026
+
+========== CROP CONSISTENCY ==========
+Maximum XYZ difference: 0.000000 mm
+
+========== INVALID DISPARITIES ==========
+Negative disparity: rejected
+Zero disparity: rejected
+Positive disparity: accepted
+
+========== PERFORMANCE ==========
+Mean wall: 3.2047 ms
+P95 wall: 3.2427 ms
+Mean CPU: 3.2065 ms
+
+VALIDATION PASSED

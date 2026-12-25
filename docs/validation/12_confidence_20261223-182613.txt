@@ -1,0 +1,228 @@
+========== EFFECTIVE PARAMETERS ==========
+OpenCV: 4.10.0
+Uniqueness: 0
+Speckle area: 0
+Consistency: 1000000
+WLS LRC: 24
+WLS radius: 1
+
+Configurations: 48
+
+[1/48] CAP=31 LRC=16 RADIUS=0
+RAW | Frames: 30/30 | Coverage: 15.77% | Zero confidence: 84.23% | MAE: 55.33 mm | STD: 1.84 mm
+WLS | Frames: 30/30 | Coverage: 15.77% | Zero confidence: 84.23% | MAE: 54.75 mm | STD: 20.07 mm
+
+[2/48] CAP=31 LRC=16 RADIUS=1
+RAW | Frames: 29/30 | Coverage: 2.34% | Zero confidence: 97.65% | MAE: 77.38 mm | STD: 51.72 mm
+WLS | Frames: 29/30 | Coverage: 2.34% | Zero confidence: 97.65% | MAE: 74.69 mm | STD: 40.81 mm
+
+[3/48] CAP=31 LRC=16 RADIUS=2
+RAW | Frames: 0/30 | Coverage: 0.28% | Zero confidence: 99.72% | MAE: nan mm | STD: nan mm
+WLS | Frames: 0/30 | Coverage: 0.28% | Zero confidence: 99.72% | MAE: nan mm | STD: nan mm
+
+[4/48] CAP=31 LRC=16 RADIUS=3
+RAW | Frames: 0/30 | Coverage: 0.01% | Zero confidence: 99.99% | MAE: nan mm | STD: nan mm
+WLS | Frames: 0/30 | Coverage: 0.01% | Zero confidence: 99.99% | MAE: nan mm | STD: nan mm
+
+[5/48] CAP=31 LRC=24 RADIUS=0
+RAW | Frames: 30/30 | Coverage: 17.25% | Zero confidence: 82.75% | MAE: 55.35 mm | STD: 1.82 mm
+WLS | Frames: 30/30 | Coverage: 17.25% | Zero confidence: 82.75% | MAE: 53.34 mm | STD: 19.43 mm
+
+[6/48] CAP=31 LRC=24 RADIUS=1
+RAW | Frames: 29/30 | Coverage: 2.40% | Zero confidence: 97.58% | MAE: 74.86 mm | STD: 50.64 mm
+WLS | Frames: 29/30 | Coverage: 2.40% | Zero confidence: 97.58% | MAE: 75.01 mm | STD: 40.82 mm
+
+[7/48] CAP=31 LRC=24 RADIUS=2
+RAW | Frames: 0/30 | Coverage: 0.28% | Zero confidence: 99.72% | MAE: nan mm | STD: nan mm
+WLS | Frames: 0/30 | Coverage: 0.28% | Zero confidence: 99.72% | MAE: nan mm | STD: nan mm
+
+[8/48] CAP=31 LRC=24 RADIUS=3
+RAW | Frames: 0/30 | Coverage: 0.01% | Zero confidence: 99.99% | MAE: nan mm | STD: nan mm
+WLS | Frames: 0/30 | Coverage: 0.01% | Zero confidence: 99.99% | MAE: nan mm | STD: nan mm
+
+[9/48] CAP=31 LRC=32 RADIUS=0
+RAW | Frames: 30/30 | Coverage: 18.16% | Zero confidence: 81.84% | MAE: 55.44 mm | STD: 1.82 mm
+WLS | Frames: 30/30 | Coverage: 18.16% | Zero confidence: 81.84% | MAE: 52.81 mm | STD: 19.26 mm
+
+[10/48] CAP=31 LRC=32 RADIUS=1
+RAW | Frames: 29/30 | Coverage: 2.42% | Zero confidence: 97.56% | MAE: 74.85 mm | STD: 50.64 mm
+WLS | Frames: 29/30 | Coverage: 2.42% | Zero confidence: 97.56% | MAE: 74.98 mm | STD: 40.72 mm
+
+[11/48] CAP=31 LRC=32 RADIUS=2
+RAW | Frames: 0/30 | Coverage: 0.28% | Zero confidence: 99.72% | MAE: nan mm | STD: nan mm
+WLS | Frames: 0/30 | Coverage: 0.28% | Zero confidence: 99.72% | MAE: nan mm | STD: nan mm
+
+[12/48] CAP=31 LRC=32 RADIUS=3
+RAW | Frames: 0/30 | Coverage: 0.01% | Zero confidence: 99.99% | MAE: nan mm | STD: nan mm
+WLS | Frames: 0/30 | Coverage: 0.01% | Zero confidence: 99.99% | MAE: nan mm | STD: nan mm
+
+[13/48] CAP=31 LRC=48 RADIUS=0
+RAW | Frames: 30/30 | Coverage: 18.77% | Zero confidence: 81.23% | MAE: 55.44 mm | STD: 1.66 mm
+WLS | Frames: 30/30 | Coverage: 18.77% | Zero confidence: 81.23% | MAE: 51.80 mm | STD: 18.54 mm
+
+[14/48] CAP=31 LRC=48 RADIUS=1
+RAW | Frames: 29/30 | Coverage: 2.43% | Zero confidence: 97.55% | MAE: 74.85 mm | STD: 50.64 mm
+WLS | Frames: 29/30 | Coverage: 2.43% | Zero confidence: 97.55% | MAE: 74.97 mm | STD: 40.66 mm
+
+[15/48] CAP=31 LRC=48 RADIUS=2
+RAW | Frames: 0/30 | Coverage: 0.28% | Zero confidence: 99.72% | MAE: nan mm | STD: nan mm
+WLS | Frames: 0/30 | Coverage: 0.28% | Zero confidence: 99.72% | MAE: nan mm | STD: nan mm
+
+[16/48] CAP=31 LRC=48 RADIUS=3
+RAW | Frames: 0/30 | Coverage: 0.01% | Zero confidence: 99.99% | MAE: nan mm | STD: nan mm
+WLS | Frames: 0/30 | Coverage: 0.01% | Zero confidence: 99.99% | MAE: nan mm | STD: nan mm
+
+[17/48] CAP=31 LRC=64 RADIUS=0
+RAW | Frames: 30/30 | Coverage: 19.01% | Zero confidence: 80.99% | MAE: 55.46 mm | STD: 1.62 mm
+WLS | Frames: 30/30 | Coverage: 19.01% | Zero confidence: 80.99% | MAE: 52.17 mm | STD: 17.06 mm
+
+[18/48] CAP=31 LRC=64 RADIUS=1
+RAW | Frames: 29/30 | Coverage: 2.43% | Zero confidence: 97.55% | MAE: 74.85 mm | STD: 50.64 mm
+WLS | Frames: 29/30 | Coverage: 2.43% | Zero confidence: 97.55% | MAE: 74.96 mm | STD: 40.65 mm
+
+[19/48] CAP=31 LRC=64 RADIUS=2
+RAW | Frames: 0/30 | Coverage: 0.28% | Zero confidence: 99.72% | MAE: nan mm | STD: nan mm
+WLS | Frames: 0/30 | Coverage: 0.28% | Zero confidence: 99.72% | MAE: nan mm | STD: nan mm
+
+[20/48] CAP=31 LRC=64 RADIUS=3
+RAW | Frames: 0/30 | Coverage: 0.01% | Zero confidence: 99.99% | MAE: nan mm | STD: nan mm
+WLS | Frames: 0/30 | Coverage: 0.01% | Zero confidence: 99.99% | MAE: nan mm | STD: nan mm
+
+[21/48] CAP=31 LRC=96 RADIUS=0
+RAW | Frames: 30/30 | Coverage: 19.22% | Zero confidence: 80.78% | MAE: 55.55 mm | STD: 1.81 mm
+WLS | Frames: 30/30 | Coverage: 19.22% | Zero confidence: 80.78% | MAE: 52.83 mm | STD: 16.74 mm
+
+[22/48] CAP=31 LRC=96 RADIUS=1
+RAW | Frames: 29/30 | Coverage: 2.43% | Zero confidence: 97.55% | MAE: 74.85 mm | STD: 50.64 mm
+WLS | Frames: 29/30 | Coverage: 2.43% | Zero confidence: 97.55% | MAE: 74.94 mm | STD: 40.61 mm
+
+[23/48] CAP=31 LRC=96 RADIUS=2
+RAW | Frames: 0/30 | Coverage: 0.28% | Zero confidence: 99.72% | MAE: nan mm | STD: nan mm
+WLS | Frames: 0/30 | Coverage: 0.28% | Zero confidence: 99.72% | MAE: nan mm | STD: nan mm
+
+[24/48] CAP=31 LRC=96 RADIUS=3
+RAW | Frames: 0/30 | Coverage: 0.01% | Zero confidence: 99.99% | MAE: nan mm | STD: nan mm
+WLS | Frames: 0/30 | Coverage: 0.01% | Zero confidence: 99.99% | MAE: nan mm | STD: nan mm
+
+[25/48] CAP=63 LRC=16 RADIUS=0
+RAW | Frames: 30/30 | Coverage: 16.79% | Zero confidence: 83.21% | MAE: 53.51 mm | STD: 1.22 mm
+WLS | Frames: 30/30 | Coverage: 16.79% | Zero confidence: 83.21% | MAE: 49.95 mm | STD: 18.84 mm
+
+[26/48] CAP=63 LRC=16 RADIUS=1
+RAW | Frames: 28/30 | Coverage: 2.30% | Zero confidence: 97.69% | MAE: 53.78 mm | STD: 1.99 mm
+WLS | Frames: 28/30 | Coverage: 2.30% | Zero confidence: 97.69% | MAE: 58.17 mm | STD: 17.31 mm
+
+[27/48] CAP=63 LRC=16 RADIUS=2
+RAW | Frames: 0/30 | Coverage: 0.16% | Zero confidence: 99.84% | MAE: nan mm | STD: nan mm
+WLS | Frames: 0/30 | Coverage: 0.16% | Zero confidence: 99.84% | MAE: nan mm | STD: nan mm
+
+[28/48] CAP=63 LRC=16 RADIUS=3
+RAW | Frames: 0/30 | Coverage: 0.00% | Zero confidence: 100.00% | MAE: nan mm | STD: nan mm
+WLS | Frames: 0/30 | Coverage: 0.00% | Zero confidence: 100.00% | MAE: nan mm | STD: nan mm
+
+[29/48] CAP=63 LRC=24 RADIUS=0
+RAW | Frames: 30/30 | Coverage: 18.43% | Zero confidence: 81.57% | MAE: 53.57 mm | STD: 1.26 mm
+WLS | Frames: 30/30 | Coverage: 18.43% | Zero confidence: 81.57% | MAE: 51.97 mm | STD: 18.92 mm
+
+[30/48] CAP=63 LRC=24 RADIUS=1
+RAW | Frames: 28/30 | Coverage: 2.42% | Zero confidence: 97.57% | MAE: 53.58 mm | STD: 1.62 mm
+WLS | Frames: 28/30 | Coverage: 2.42% | Zero confidence: 97.57% | MAE: 58.14 mm | STD: 16.88 mm
+
+[31/48] CAP=63 LRC=24 RADIUS=2
+RAW | Frames: 0/30 | Coverage: 0.16% | Zero confidence: 99.84% | MAE: nan mm | STD: nan mm
+WLS | Frames: 0/30 | Coverage: 0.16% | Zero confidence: 99.84% | MAE: nan mm | STD: nan mm
+
+[32/48] CAP=63 LRC=24 RADIUS=3
+RAW | Frames: 0/30 | Coverage: 0.00% | Zero confidence: 100.00% | MAE: nan mm | STD: nan mm
+WLS | Frames: 0/30 | Coverage: 0.00% | Zero confidence: 100.00% | MAE: nan mm | STD: nan mm
+
+[33/48] CAP=63 LRC=32 RADIUS=0
+RAW | Frames: 30/30 | Coverage: 19.11% | Zero confidence: 80.89% | MAE: 53.65 mm | STD: 1.28 mm
+WLS | Frames: 30/30 | Coverage: 19.11% | Zero confidence: 80.89% | MAE: 51.44 mm | STD: 18.43 mm
+
+[34/48] CAP=63 LRC=32 RADIUS=1
+RAW | Frames: 28/30 | Coverage: 2.43% | Zero confidence: 97.56% | MAE: 53.60 mm | STD: 1.59 mm
+WLS | Frames: 28/30 | Coverage: 2.43% | Zero confidence: 97.56% | MAE: 57.55 mm | STD: 16.11 mm
+
+[35/48] CAP=63 LRC=32 RADIUS=2
+RAW | Frames: 0/30 | Coverage: 0.16% | Zero confidence: 99.84% | MAE: nan mm | STD: nan mm
+WLS | Frames: 0/30 | Coverage: 0.16% | Zero confidence: 99.84% | MAE: nan mm | STD: nan mm
+
+[36/48] CAP=63 LRC=32 RADIUS=3
+RAW | Frames: 0/30 | Coverage: 0.00% | Zero confidence: 100.00% | MAE: nan mm | STD: nan mm
+WLS | Frames: 0/30 | Coverage: 0.00% | Zero confidence: 100.00% | MAE: nan mm | STD: nan mm
+
+[37/48] CAP=63 LRC=48 RADIUS=0
+RAW | Frames: 30/30 | Coverage: 19.60% | Zero confidence: 80.40% | MAE: 53.66 mm | STD: 1.19 mm
+WLS | Frames: 30/30 | Coverage: 19.60% | Zero confidence: 80.40% | MAE: 50.87 mm | STD: 18.98 mm
+
+[38/48] CAP=63 LRC=48 RADIUS=1
+RAW | Frames: 28/30 | Coverage: 2.44% | Zero confidence: 97.55% | MAE: 53.61 mm | STD: 1.58 mm
+WLS | Frames: 28/30 | Coverage: 2.44% | Zero confidence: 97.55% | MAE: 56.99 mm | STD: 15.94 mm
+
+[39/48] CAP=63 LRC=48 RADIUS=2
+RAW | Frames: 0/30 | Coverage: 0.16% | Zero confidence: 99.84% | MAE: nan mm | STD: nan mm
+WLS | Frames: 0/30 | Coverage: 0.16% | Zero confidence: 99.84% | MAE: nan mm | STD: nan mm
+
+[40/48] CAP=63 LRC=48 RADIUS=3
+RAW | Frames: 0/30 | Coverage: 0.00% | Zero confidence: 100.00% | MAE: nan mm | STD: nan mm
+WLS | Frames: 0/30 | Coverage: 0.00% | Zero confidence: 100.00% | MAE: nan mm | STD: nan mm
+
+[41/48] CAP=63 LRC=64 RADIUS=0
+RAW | Frames: 30/30 | Coverage: 19.79% | Zero confidence: 80.21% | MAE: 53.67 mm | STD: 1.18 mm
+WLS | Frames: 30/30 | Coverage: 19.79% | Zero confidence: 80.21% | MAE: 50.85 mm | STD: 19.05 mm
+
+[42/48] CAP=63 LRC=64 RADIUS=1
+RAW | Frames: 28/30 | Coverage: 2.44% | Zero confidence: 97.55% | MAE: 53.61 mm | STD: 1.58 mm
+WLS | Frames: 28/30 | Coverage: 2.44% | Zero confidence: 97.55% | MAE: 57.02 mm | STD: 15.93 mm
+
+[43/48] CAP=63 LRC=64 RADIUS=2
+RAW | Frames: 0/30 | Coverage: 0.16% | Zero confidence: 99.84% | MAE: nan mm | STD: nan mm
+WLS | Frames: 0/30 | Coverage: 0.16% | Zero confidence: 99.84% | MAE: nan mm | STD: nan mm
+
+[44/48] CAP=63 LRC=64 RADIUS=3
+RAW | Frames: 0/30 | Coverage: 0.00% | Zero confidence: 100.00% | MAE: nan mm | STD: nan mm
+WLS | Frames: 0/30 | Coverage: 0.00% | Zero confidence: 100.00% | MAE: nan mm | STD: nan mm
+
+[45/48] CAP=63 LRC=96 RADIUS=0
+RAW | Frames: 30/30 | Coverage: 19.94% | Zero confidence: 80.06% | MAE: 53.62 mm | STD: 1.19 mm
+WLS | Frames: 30/30 | Coverage: 19.94% | Zero confidence: 80.06% | MAE: 50.90 mm | STD: 18.44 mm
+
+[46/48] CAP=63 LRC=96 RADIUS=1
+RAW | Frames: 28/30 | Coverage: 2.44% | Zero confidence: 97.55% | MAE: 53.61 mm | STD: 1.58 mm
+WLS | Frames: 28/30 | Coverage: 2.44% | Zero confidence: 97.55% | MAE: 57.09 mm | STD: 15.91 mm
+
+[47/48] CAP=63 LRC=96 RADIUS=2
+RAW | Frames: 0/30 | Coverage: 0.16% | Zero confidence: 99.84% | MAE: nan mm | STD: nan mm
+WLS | Frames: 0/30 | Coverage: 0.16% | Zero confidence: 99.84% | MAE: nan mm | STD: nan mm
+
+[48/48] CAP=63 LRC=96 RADIUS=3
+RAW | Frames: 0/30 | Coverage: 0.00% | Zero confidence: 100.00% | MAE: nan mm | STD: nan mm
+WLS | Frames: 0/30 | Coverage: 0.00% | Zero confidence: 100.00% | MAE: nan mm | STD: nan mm
+
+========== HIGHEST COVERAGE ==========
+{'cap': 63, 'lrc': 96, 'radius': 0, 'method': 'RAW', 'frames': 30, 'coverage_pct': np.float64(19.93852865357922), 'zero_confidence_pct': np.float64(80.06147134642077), 'mean_m': np.float64(0.8663807570934295), 'mae_mm': np.float64(53.619242906570456), 'rmse_mm': np.float64(53.63194862799036), 'std_mm': np.float64(1.187305161477426), 'cpu_ms': np.float64(37.793675100000705)}
+{'cap': 63, 'lrc': 96, 'radius': 0, 'method': 'WLS', 'frames': 30, 'coverage_pct': np.float64(19.93852865357922), 'zero_confidence_pct': np.float64(80.06147134642077), 'mean_m': np.float64(0.8692441503206889), 'mae_mm': np.float64(50.90444517135622), 'rmse_mm': np.float64(53.89802728839749), 'std_mm': np.float64(18.443980484588288), 'cpu_ms': np.float64(37.793675100000705)}
+{'cap': 63, 'lrc': 64, 'radius': 0, 'method': 'RAW', 'frames': 30, 'coverage_pct': np.float64(19.793773547491572), 'zero_confidence_pct': np.float64(80.20622645250843), 'mean_m': np.float64(0.8663342853387197), 'mae_mm': np.float64(53.66571466128033), 'rmse_mm': np.float64(53.67825693844817), 'std_mm': np.float64(1.180153925129329), 'cpu_ms': np.float64(38.963846599999854)}
+{'cap': 63, 'lrc': 64, 'radius': 0, 'method': 'WLS', 'frames': 30, 'coverage_pct': np.float64(19.793773547491572), 'zero_confidence_pct': np.float64(80.20622645250843), 'mean_m': np.float64(0.8693440934022267), 'mae_mm': np.float64(50.84664257367454), 'rmse_mm': np.float64(54.006709575686166), 'std_mm': np.float64(19.047231836624395), 'cpu_ms': np.float64(38.963846599999854)}
+{'cap': 63, 'lrc': 48, 'radius': 0, 'method': 'RAW', 'frames': 30, 'coverage_pct': np.float64(19.60142772159429), 'zero_confidence_pct': np.float64(80.39857227840571), 'mean_m': np.float64(0.8663435975710551), 'mae_mm': np.float64(53.65640242894492), 'rmse_mm': np.float64(53.669134653584784), 'std_mm': np.float64(1.188954705087959), 'cpu_ms': np.float64(37.797672733334295)}
+{'cap': 63, 'lrc': 48, 'radius': 0, 'method': 'WLS', 'frames': 30, 'coverage_pct': np.float64(19.60142772159429), 'zero_confidence_pct': np.float64(80.39857227840571), 'mean_m': np.float64(0.8693224529425303), 'mae_mm': np.float64(50.86828303337099), 'rmse_mm': np.float64(54.004185987496534), 'std_mm': np.float64(18.980161923205358), 'cpu_ms': np.float64(37.797672733334295)}
+{'cap': 31, 'lrc': 96, 'radius': 0, 'method': 'RAW', 'frames': 30, 'coverage_pct': np.float64(19.22070196311719), 'zero_confidence_pct': np.float64(80.77929803688282), 'mean_m': np.float64(0.86445458928744), 'mae_mm': np.float64(55.545410712560034), 'rmse_mm': np.float64(55.57406104139189), 'std_mm': np.float64(1.8147696933874211), 'cpu_ms': np.float64(37.68169166666671)}
+{'cap': 31, 'lrc': 96, 'radius': 0, 'method': 'WLS', 'frames': 30, 'coverage_pct': np.float64(19.22070196311719), 'zero_confidence_pct': np.float64(80.77929803688282), 'mean_m': np.float64(0.8671703159809112), 'mae_mm': np.float64(52.82968401908876), 'rmse_mm': np.float64(55.33513396557384), 'std_mm': np.float64(16.74354854958519), 'cpu_ms': np.float64(37.68169166666671)}
+{'cap': 63, 'lrc': 32, 'radius': 0, 'method': 'RAW', 'frames': 30, 'coverage_pct': np.float64(19.10569105691057), 'zero_confidence_pct': np.float64(80.89430894308946), 'mean_m': np.float64(0.8663531223932902), 'mae_mm': np.float64(53.646877606709815), 'rmse_mm': np.float64(53.66152184813518), 'std_mm': np.float64(1.2750051150338382), 'cpu_ms': np.float64(38.349610800000285)}
+{'cap': 63, 'lrc': 32, 'radius': 0, 'method': 'WLS', 'frames': 30, 'coverage_pct': np.float64(19.10569105691057), 'zero_confidence_pct': np.float64(80.89430894308946), 'mean_m': np.float64(0.8686661382516225), 'mae_mm': np.float64(51.440376361211165), 'rmse_mm': np.float64(54.438565544765055), 'std_mm': np.float64(18.431384120293398), 'cpu_ms': np.float64(38.349610800000285)}
+
+========== LOWEST MAE ==========
+{'cap': 63, 'lrc': 16, 'radius': 0, 'method': 'WLS', 'frames': 30, 'coverage_pct': np.float64(16.78564346619076), 'zero_confidence_pct': np.float64(83.21435653380922), 'mean_m': np.float64(0.8702360828717549), 'mae_mm': np.float64(49.954653104146345), 'rmse_mm': np.float64(53.09971548866651), 'std_mm': np.float64(18.84050122961862), 'cpu_ms': np.float64(37.82616840000005)}
+{'cap': 63, 'lrc': 64, 'radius': 0, 'method': 'WLS', 'frames': 30, 'coverage_pct': np.float64(19.793773547491572), 'zero_confidence_pct': np.float64(80.20622645250843), 'mean_m': np.float64(0.8693440934022267), 'mae_mm': np.float64(50.84664257367454), 'rmse_mm': np.float64(54.006709575686166), 'std_mm': np.float64(19.047231836624395), 'cpu_ms': np.float64(38.963846599999854)}
+{'cap': 63, 'lrc': 48, 'radius': 0, 'method': 'WLS', 'frames': 30, 'coverage_pct': np.float64(19.60142772159429), 'zero_confidence_pct': np.float64(80.39857227840571), 'mean_m': np.float64(0.8693224529425303), 'mae_mm': np.float64(50.86828303337099), 'rmse_mm': np.float64(54.004185987496534), 'std_mm': np.float64(18.980161923205358), 'cpu_ms': np.float64(37.797672733334295)}
+{'cap': 63, 'lrc': 96, 'radius': 0, 'method': 'WLS', 'frames': 30, 'coverage_pct': np.float64(19.93852865357922), 'zero_confidence_pct': np.float64(80.06147134642077), 'mean_m': np.float64(0.8692441503206889), 'mae_mm': np.float64(50.90444517135622), 'rmse_mm': np.float64(53.89802728839749), 'std_mm': np.float64(18.443980484588288), 'cpu_ms': np.float64(37.793675100000705)}
+{'cap': 63, 'lrc': 32, 'radius': 0, 'method': 'WLS', 'frames': 30, 'coverage_pct': np.float64(19.10569105691057), 'zero_confidence_pct': np.float64(80.89430894308946), 'mean_m': np.float64(0.8686661382516225), 'mae_mm': np.float64(51.440376361211165), 'rmse_mm': np.float64(54.438565544765055), 'std_mm': np.float64(18.431384120293398), 'cpu_ms': np.float64(38.349610800000285)}
+{'cap': 31, 'lrc': 48, 'radius': 0, 'method': 'WLS', 'frames': 30, 'coverage_pct': np.float64(18.772556018243108), 'zero_confidence_pct': np.float64(81.22744398175688), 'mean_m': np.float64(0.8682031869888306), 'mae_mm': np.float64(51.79681301116945), 'rmse_mm': np.float64(54.91006132346289), 'std_mm': np.float64(18.53807814032958), 'cpu_ms': np.float64(38.168491799999835)}
+{'cap': 63, 'lrc': 24, 'radius': 0, 'method': 'WLS', 'frames': 30, 'coverage_pct': np.float64(18.42950624628197), 'zero_confidence_pct': np.float64(81.57049375371801), 'mean_m': np.float64(0.868219530582428), 'mae_mm': np.float64(51.971205393473326), 'rmse_mm': np.float64(55.020064176800844), 'std_mm': np.float64(18.918804244723688), 'cpu_ms': np.float64(37.779300399999485)}
+{'cap': 31, 'lrc': 64, 'radius': 0, 'method': 'WLS', 'frames': 30, 'coverage_pct': np.float64(19.00654372397382), 'zero_confidence_pct': np.float64(80.99345627602617), 'mean_m': np.float64(0.8678344110647838), 'mae_mm': np.float64(52.165588935216284), 'rmse_mm': np.float64(54.7946279448823), 'std_mm': np.float64(17.05576804021145), 'cpu_ms': np.float64(37.71147950000007)}
+{'cap': 31, 'lrc': 32, 'radius': 0, 'method': 'WLS', 'frames': 30, 'coverage_pct': np.float64(18.15585960737656), 'zero_confidence_pct': np.float64(81.84414039262346), 'mean_m': np.float64(0.8671895881493886), 'mae_mm': np.float64(52.81041185061139), 'rmse_mm': np.float64(56.1011260702327), 'std_mm': np.float64(19.25500597292897), 'cpu_ms': np.float64(37.603436866666655)}
+{'cap': 31, 'lrc': 96, 'radius': 0, 'method': 'WLS', 'frames': 30, 'coverage_pct': np.float64(19.22070196311719), 'zero_confidence_pct': np.float64(80.77929803688282), 'mean_m': np.float64(0.8671703159809112), 'mae_mm': np.float64(52.82968401908876), 'rmse_mm': np.float64(55.33513396557384), 'std_mm': np.float64(16.74354854958519), 'cpu_ms': np.float64(37.68169166666671)}
+
+OPTIMIZATION COMPLETE
+Report: /home/ardupilot/StereoVision-UAV-Independent/docs/validation/12_confidence_20261223-182614.csv

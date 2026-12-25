@@ -1,0 +1,63 @@
+========== CROP VALIDATION ==========
+Reference: 0.920 m
+ROI center: (325, 125)
+
+WIDTH: 320
+WLS ROI: (128, 0, 192, 200)
+Coverage: 20.74%
+Zero confidence: 79.26%
+CPU: 39.48 ms
+
+RAW
+Frames: 30/30
+Mean: 0.8622 m
+MAE: 57.82 mm
+RMSE: 57.86 mm
+STD: 2.18 mm
+
+WLS
+Frames: 30/30
+Mean: 0.8860 m
+MAE: 34.48 mm
+RMSE: 38.66 mm
+STD: 18.64 mm
+
+WIDTH: 480
+WLS ROI: (128, 0, 352, 200)
+Coverage: 20.93%
+Zero confidence: 79.07%
+CPU: 71.85 ms
+
+RAW
+Frames: 30/30
+Mean: 0.8618 m
+MAE: 58.23 mm
+RMSE: 58.27 mm
+STD: 2.15 mm
+
+WLS
+Frames: 30/30
+Mean: 0.8837 m
+MAE: 36.28 mm
+RMSE: 39.15 mm
+STD: 14.95 mm
+
+WIDTH: 640
+WLS ROI: (128, 0, 512, 200)
+Coverage: 20.93%
+Zero confidence: 79.07%
+CPU: 97.15 ms
+
+RAW
+Frames: 30/30
+Mean: 0.8618 m
+MAE: 58.23 mm
+RMSE: 58.27 mm
+STD: 2.15 mm
+
+WLS
+Frames: 30/30
+Mean: 0.8837 m
+MAE: 36.28 mm
+RMSE: 39.15 mm
+STD: 14.95 mm

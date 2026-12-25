@@ -1,0 +1,21 @@
+========== METRIC VALIDATION ==========
+Reference: 0.920 m
+Frames: 30
+ROI center: (170, 143)
+Coverage: 1.59%
+
+RAW
+Mean: 0.8565 m
+Median: 0.8563 m
+Bias: -63.54 mm
+MAE: 63.54 mm
+RMSE: 63.63 mm
+STD: 3.58 mm
+
+WLS
+Mean: 0.8537 m
+Median: 0.8538 m
+Bias: -66.26 mm
+MAE: 66.26 mm
+RMSE: 66.67 mm
+STD: 7.50 mm

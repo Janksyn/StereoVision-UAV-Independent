@@ -1,0 +1,93 @@
+========== CORNER DEPTH VALIDATION ==========
+Provisional reference: 0.970 m
+Focal length: 443.480956 px
+Rectified baseline: 189.756503 mm
+Translation norm: 189.756503 mm
+Expected disparity: 86.7561 px
+Frame 01 | Disparity: 96.612 px | Depth: 0.8710 m | Vertical error: 3.136 px | Confident corners: 2/54
+Frame 02 | Disparity: 96.591 px | Depth: 0.8712 m | Vertical error: 3.116 px | Confident corners: 1/54
+Frame 03 | Disparity: 96.599 px | Depth: 0.8712 m | Vertical error: 3.140 px | Confident corners: 3/54
+Frame 04 | Disparity: 96.575 px | Depth: 0.8714 m | Vertical error: 3.131 px | Confident corners: 1/54
+Frame 05 | Disparity: 96.602 px | Depth: 0.8711 m | Vertical error: 3.155 px | Confident corners: 3/54
+Frame 06 | Disparity: 96.594 px | Depth: 0.8712 m | Vertical error: 3.122 px | Confident corners: 2/54
+Frame 07 | Disparity: 96.573 px | Depth: 0.8714 m | Vertical error: 3.130 px | Confident corners: 3/54
+Frame 08 | Disparity: 96.598 px | Depth: 0.8712 m | Vertical error: 3.151 px | Confident corners: 2/54
+Frame 09 | Disparity: 96.601 px | Depth: 0.8711 m | Vertical error: 3.174 px | Confident corners: 1/54
+Frame 10 | Disparity: 96.613 px | Depth: 0.8710 m | Vertical error: 3.158 px | Confident corners: 2/54
+Frame 11 | Disparity: 96.625 px | Depth: 0.8709 m | Vertical error: 3.186 px | Confident corners: 1/54
+Frame 12 | Disparity: 96.621 px | Depth: 0.8710 m | Vertical error: 3.172 px | Confident corners: 2/54
+Frame 13 | Disparity: 96.602 px | Depth: 0.8711 m | Vertical error: 3.168 px | Confident corners: 1/54
+Frame 14 | Disparity: 96.594 px | Depth: 0.8712 m | Vertical error: 3.160 px | Confident corners: 1/54
+Frame 15 | Disparity: 96.580 px | Depth: 0.8713 m | Vertical error: 3.156 px | Confident corners: 6/54
+Frame 16 | Disparity: 96.558 px | Depth: 0.8715 m | Vertical error: 3.151 px | Confident corners: 4/54
+Frame 17 | Disparity: 96.566 px | Depth: 0.8715 m | Vertical error: 3.136 px | Confident corners: 1/54
+Frame 18 | Disparity: 96.580 px | Depth: 0.8713 m | Vertical error: 3.152 px | Confident corners: 2/54
+Frame 19 | Disparity: 96.563 px | Depth: 0.8715 m | Vertical error: 3.136 px | Confident corners: 2/54
+Frame 20 | Disparity: 96.571 px | Depth: 0.8714 m | Vertical error: 3.133 px | Confident corners: 3/54
+Frame 21 | Disparity: 96.604 px | Depth: 0.8711 m | Vertical error: 3.127 px | Confident corners: 4/54
+Frame 22 | Disparity: 96.602 px | Depth: 0.8711 m | Vertical error: 3.124 px | Confident corners: 5/54
+Frame 23 | Disparity: 96.611 px | Depth: 0.8711 m | Vertical error: 3.142 px | Confident corners: 1/54
+Frame 24 | Disparity: 96.599 px | Depth: 0.8712 m | Vertical error: 3.119 px | Confident corners: 1/54
+Frame 25 | Disparity: 96.587 px | Depth: 0.8713 m | Vertical error: 3.123 px | Confident corners: 3/54
+Frame 26 | Disparity: 96.584 px | Depth: 0.8713 m | Vertical error: 3.138 px | Confident corners: 1/54
+Frame 27 | Disparity: 96.580 px | Depth: 0.8713 m | Vertical error: 3.155 px | Confident corners: 1/54
+Frame 28 | Disparity: 96.586 px | Depth: 0.8713 m | Vertical error: 3.172 px | Confident corners: 3/54
+Frame 29 | Disparity: 96.567 px | Depth: 0.8715 m | Vertical error: 3.162 px | Confident corners: 2/54
+Frame 30 | Disparity: 96.561 px | Depth: 0.8715 m | Vertical error: 3.131 px | Confident corners: 4/54
+
+========== SUMMARY ==========
+Accepted pairs: 30/30
+Median vertical error: 3.1465 px
+P95 vertical error: 3.7266 px
+
+CORNERS
+Frames: 30/30
+Mean depth: 0.871244 m
+Median depth: 0.871221 m
+Bias: -98.756 mm
+MAE: 98.756 mm
+STD: 0.165 mm
+
+RAW
+Frames: 30/30
+Mean depth: 0.914105 m
+Median depth: 0.897488 m
+Bias: -55.895 mm
+MAE: 64.448 mm
+STD: 40.580 mm
+
+WLS
+Frames: 30/30
+Mean depth: 0.833801 m
+Median depth: 0.834235 m
+Bias: -136.199 mm
+MAE: 136.199 mm
+STD: 7.830 mm
+
+RAW_CONF
+Frames: 30/30
+Mean depth: 0.701965 m
+Median depth: 0.697283 m
+Bias: -268.035 mm
+MAE: 268.035 mm
+STD: 17.542 mm
+
+WLS_CONF
+Frames: 30/30
+Mean depth: 0.840940 m
+Median depth: 0.826339 m
+Bias: -129.060 mm
+MAE: 129.771 mm
+STD: 50.915 mm
+
+RAW vs CORNER DISPARITY
+Compared corners: 1620
+Bias: -11.3722 px
+MAE: 23.3412 px
+RMSE: 30.8287 px
+
+WLS vs CORNER DISPARITY
+Compared corners: 1620
+Bias: 3.8701 px
+MAE: 6.8070 px
+RMSE: 8.0324 px

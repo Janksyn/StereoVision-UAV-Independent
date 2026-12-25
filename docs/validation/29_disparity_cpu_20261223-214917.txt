@@ -1,0 +1,19 @@
+OpenCV: 4.10.0
+Threads: 2
+Scenes: 3
+Disparities= 32 | Wall=12.434 ms | CPU=24.855 ms | SGBM=8.752 ms | WLS=3.653 ms | Coverage=28.54% | CPU at 15 FPS=37.28%
+Disparities= 48 | Wall=14.113 ms | CPU=27.858 ms | SGBM=10.528 ms | WLS=3.556 ms | Coverage=41.81% | CPU at 15 FPS=41.79%
+Disparities= 64 | Wall=15.253 ms | CPU=30.493 ms | SGBM=11.891 ms | WLS=3.334 ms | Coverage=54.16% | CPU at 15 FPS=45.74%
+Disparities= 80 | Wall=16.294 ms | CPU=32.559 ms | SGBM=13.079 ms | WLS=3.187 ms | Coverage=49.90% | CPU at 15 FPS=48.84%
+Disparities= 96 | Wall=17.767 ms | CPU=34.506 ms | SGBM=14.564 ms | WLS=3.175 ms | Coverage=47.10% | CPU at 15 FPS=51.76%
+Disparities=112 | Wall=17.868 ms | CPU=35.548 ms | SGBM=14.902 ms | WLS=2.939 ms | Coverage=42.72% | CPU at 15 FPS=53.32%
+Disparities=128 | Wall=18.263 ms | CPU=36.510 ms | SGBM=15.446 ms | WLS=2.788 ms | Coverage=38.61% | CPU at 15 FPS=54.76%
+
+========== CPU COMPARISON ==========
+Disparities= 32 | CPU reduction vs 128=31.92%
+Disparities= 48 | CPU reduction vs 128=23.70%
+Disparities= 64 | CPU reduction vs 128=16.48%
+Disparities= 80 | CPU reduction vs 128=10.82%
+Disparities= 96 | CPU reduction vs 128=5.49%
+Disparities=112 | CPU reduction vs 128=2.63%
+Disparities=128 | CPU reduction vs 128=0.00%

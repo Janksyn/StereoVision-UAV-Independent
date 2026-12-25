@@ -1,0 +1,74 @@
+
+======================================================================
+21_obstacles_20261223-213132-040536.npz
+ID=4 | Area=7471 px | Median=1.4850 m | BBox=(128, 76, 244, 199)
+ID=3 | Area=15330 px | Median=1.6857 m | BBox=(207, 0, 319, 199)
+ID=2 | Area=146 px | Median=1.7847 m | BBox=(205, 0, 206, 72)
+ID=1 | Area=311 px | Median=2.0754 m | BBox=(195, 0, 204, 72)
+ID=5 | Area=129 px | Median=2.6570 m | BBox=(141, 26, 165, 39)
+ID=6 | Area=641 px | Median=2.7305 m | BBox=(128, 34, 166, 73)
+
+PAIRWISE FRAGMENT ANALYSIS
+ID 4 <-> 3 | Depth difference=200.68 mm | Pixel separation=1.00 px | 3D position separation=479.63 mm
+ID 4 <-> 2 | Depth difference=299.68 mm | Pixel separation=15.81 px | 3D position separation=545.62 mm
+ID 4 <-> 1 | Depth difference=590.36 mm | Pixel separation=15.03 px | 3D position separation=810.15 mm
+ID 4 <-> 5 | Depth difference=1172.01 mm | Pixel separation=46.27 px | 3D position separation=1314.51 mm
+ID 4 <-> 6 | Depth difference=1245.48 mm | Pixel separation=13.00 px | 3D position separation=1337.66 mm
+ID 3 <-> 2 | Depth difference=99.01 mm | Pixel separation=1.00 px | 3D position separation=345.60 mm
+ID 3 <-> 1 | Depth difference=389.68 mm | Pixel separation=3.00 px | 3D position separation=542.55 mm
+ID 3 <-> 5 | Depth difference=971.34 mm | Pixel separation=42.00 px | 3D position separation=1134.11 mm
+ID 3 <-> 6 | Depth difference=1044.80 mm | Pixel separation=41.00 px | 3D position separation=1201.64 mm
+ID 2 <-> 1 | Depth difference=290.67 mm | Pixel separation=1.00 px | 3D position separation=307.11 mm
+ID 2 <-> 5 | Depth difference=872.33 mm | Pixel separation=40.00 px | 3D position separation=908.76 mm
+ID 2 <-> 6 | Depth difference=945.80 mm | Pixel separation=39.00 px | 3D position separation=990.77 mm
+ID 1 <-> 5 | Depth difference=581.66 mm | Pixel separation=33.73 px | 3D position separation=631.71 mm
+ID 1 <-> 6 | Depth difference=655.12 mm | Pixel separation=35.01 px | 3D position separation=736.81 mm
+ID 5 <-> 6 | Depth difference=73.47 mm | Pixel separation=5.00 px | 3D position separation=175.85 mm
+
+======================================================================
+21_obstacles_20261223-213137-637892.npz
+ID=3 | Area=7336 px | Median=1.4850 m | BBox=(128, 76, 243, 199)
+ID=2 | Area=15824 px | Median=1.6857 m | BBox=(205, 0, 319, 199)
+ID=1 | Area=351 px | Median=1.9395 m | BBox=(192, 0, 204, 63)
+ID=4 | Area=290 px | Median=2.5818 m | BBox=(128, 16, 153, 48)
+
+PAIRWISE FRAGMENT ANALYSIS
+ID 3 <-> 2 | Depth difference=200.68 mm | Pixel separation=1.00 px | 3D position separation=481.69 mm
+ID 3 <-> 1 | Depth difference=454.49 mm | Pixel separation=25.00 px | 3D position separation=702.41 mm
+ID 3 <-> 4 | Depth difference=1096.76 mm | Pixel separation=37.01 px | 3D position separation=1251.63 mm
+ID 2 <-> 1 | Depth difference=253.82 mm | Pixel separation=1.00 px | 3D position separation=456.87 mm
+ID 2 <-> 4 | Depth difference=896.09 mm | Pixel separation=52.00 px | 3D position separation=1118.69 mm
+ID 1 <-> 4 | Depth difference=642.27 mm | Pixel separation=41.79 px | 3D position separation=725.30 mm
+
+======================================================================
+21_obstacles_20261223-213230-842099.npz
+ID=7 | Area=748 px | Median=1.2255 m | BBox=(131, 176, 177, 199)
+ID=6 | Area=274 px | Median=1.2383 m | BBox=(134, 153, 168, 171)
+ID=2 | Area=4494 px | Median=1.4813 m | BBox=(172, 77, 243, 199)
+ID=5 | Area=1247 px | Median=1.4981 m | BBox=(128, 85, 177, 149)
+ID=1 | Area=16411 px | Median=1.6953 m | BBox=(205, 0, 319, 199)
+ID=3 | Area=345 px | Median=1.9984 m | BBox=(197, 1, 204, 72)
+ID=4 | Area=203 px | Median=2.6276 m | BBox=(128, 54, 147, 74)
+
+PAIRWISE FRAGMENT ANALYSIS
+ID 7 <-> 6 | Depth difference=12.81 mm | Pixel separation=5.00 px | 3D position separation=71.50 mm
+ID 7 <-> 2 | Depth difference=255.82 mm | Pixel separation=13.04 px | 3D position separation=366.20 mm
+ID 7 <-> 5 | Depth difference=272.67 mm | Pixel separation=27.17 px | 3D position separation=368.10 mm
+ID 7 <-> 1 | Depth difference=469.85 mm | Pixel separation=65.38 px | 3D position separation=785.80 mm
+ID 7 <-> 3 | Depth difference=772.89 mm | Pixel separation=106.73 px | 3D position separation=1035.58 mm
+ID 7 <-> 4 | Depth difference=1402.09 mm | Pixel separation=102.00 px | 3D position separation=1483.15 mm
+ID 6 <-> 2 | Depth difference=243.01 mm | Pixel separation=15.00 px | 3D position separation=347.99 mm
+ID 6 <-> 5 | Depth difference=259.86 mm | Pixel separation=10.63 px | 3D position separation=314.43 mm
+ID 6 <-> 1 | Depth difference=457.04 mm | Pixel separation=73.82 px | 3D position separation=758.66 mm
+ID 6 <-> 3 | Depth difference=760.09 mm | Pixel separation=96.25 px | 3D position separation=988.21 mm
+ID 6 <-> 4 | Depth difference=1389.28 mm | Pixel separation=79.91 px | 3D position separation=1449.46 mm
+ID 2 <-> 5 | Depth difference=16.85 mm | Pixel separation=1.41 px | 3D position separation=291.44 mm
+ID 2 <-> 1 | Depth difference=214.03 mm | Pixel separation=1.00 px | 3D position separation=427.03 mm
+ID 2 <-> 3 | Depth difference=517.08 mm | Pixel separation=15.00 px | 3D position separation=727.08 mm
+ID 2 <-> 4 | Depth difference=1146.27 mm | Pixel separation=33.42 px | 3D position separation=1236.99 mm
+ID 5 <-> 1 | Depth difference=197.18 mm | Pixel separation=40.31 px | 3D position separation=602.70 mm
+ID 5 <-> 3 | Depth difference=500.22 mm | Pixel separation=37.64 px | 3D position separation=703.12 mm
+ID 5 <-> 4 | Depth difference=1129.42 mm | Pixel separation=11.00 px | 3D position separation=1153.88 mm
+ID 1 <-> 3 | Depth difference=303.04 mm | Pixel separation=1.00 px | 3D position separation=490.13 mm
+ID 1 <-> 4 | Depth difference=932.24 mm | Pixel separation=58.00 px | 3D position separation=1114.98 mm
+ID 3 <-> 4 | Depth difference=629.19 mm | Pixel separation=53.76 px | 3D position separation=732.50 mm
